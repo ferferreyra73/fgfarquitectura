@@ -108,6 +108,21 @@ const galleries = {
     { type: 'img', src: 'img/lomas-padel/05_interior_canchas.jpg', caption: 'Complejo Lomas Padel — Interior de las canchas · Alta Gracia, 2026' },
     { type: 'img', src: 'img/lomas-padel/04_primer_nivel.jpg', caption: 'Complejo Lomas Padel — Canchas vistas desde el primer nivel · Alta Gracia, 2026' },
   ],
+  // ── IMADEA · Templo evangélico · Barrio La Perla, Alta Gracia ──────────
+  // Carpeta: img/imadea/ + video/imadea/   |   Portada: index.html → data-gallery="IMADEA"
+  IMADEA: [
+    { type: 'img', src: 'img/imadea/render-01.jpg', caption: 'Templo IMADEA — Atrio · Recepción de la congregación al anochecer · Alta Gracia, 2026' },
+    { type: 'video', src: 'video/imadea/recorrido.mp4', caption: 'Templo IMADEA — Recorrido animado del templo, las salas y el sector pastoral · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/imadea/render-02.jpg', caption: 'Templo IMADEA — Fachada · Bloque visto, listones de madera y logo de la iglesia · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/imadea/render-03.jpg', caption: 'Templo IMADEA — Santuario · La predicación · Cielorraso de listones con garganta de luz · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/imadea/render-04.jpg', caption: 'Templo IMADEA — Santuario desde el altar · Alabanza con la congregación · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/imadea/render-05.jpg', caption: 'Templo IMADEA — Galería de acceso a salas · Uso fuera del horario de culto · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/imadea/render-06.jpg', caption: 'Templo IMADEA — Sala de oración y estudio bíblico · Biblioteca y reuniones · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/imadea/render-07.jpg', caption: 'Templo IMADEA — Patio de comunión · Encuentro de la congregación bajo la casa pastoral · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/imadea/render-08.jpg', caption: 'Templo IMADEA — Galería pastoral · Acceso a la cochera y la casa pastoral · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/imadea/render-09.jpg', caption: 'Templo IMADEA — Secretaría de la iglesia · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/imadea/render-10.jpg', caption: 'Templo IMADEA — Oficina pastoral · Reuniones y consejería · Alta Gracia, 2026' },
+  ],
 
   // ── A-498 · Armenia 498 · Córdoba ─────────────────────────────────────────
   // Carpeta: img/A-498/   |   Portada: index.html → data-gallery="A498"
