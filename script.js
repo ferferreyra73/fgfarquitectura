@@ -97,6 +97,17 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
 // ─────────────────────────────────────────────────────────────────────────────
 // Gallery modal
 const galleries = {
+  // ── Complejo Lomas Padel · Alta Gracia ───────────────────────────────
+  // Carpeta: img/lomas-padel/ + video/lomas-padel/   |   Portada: index.html → data-gallery="LOMASPADEL"
+  LOMASPADEL: [
+    { type: 'img', src: 'img/lomas-padel/01_esquina.jpg', caption: 'Complejo Lomas Padel — Esquina y acceso · Alta Gracia, 2026' },
+    { type: 'video', src: 'video/lomas-padel/recorrido.mp4', caption: 'Complejo Lomas Padel — Recorrido animado del exterior al interior · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/lomas-padel/02_frente.jpg', caption: 'Complejo Lomas Padel — Frente sobre la calle · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/lomas-padel/06_aerea.jpg', caption: 'Complejo Lomas Padel — Vista aérea · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/lomas-padel/03_piel_perforada.jpg', caption: 'Complejo Lomas Padel — Piel de chapa perforada y vidrio · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/lomas-padel/05_interior_canchas.jpg', caption: 'Complejo Lomas Padel — Interior de las canchas · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/lomas-padel/04_primer_nivel.jpg', caption: 'Complejo Lomas Padel — Canchas vistas desde el primer nivel · Alta Gracia, 2026' },
+  ],
 
   // ── A-498 · Armenia 498 · Córdoba ─────────────────────────────────────────
   // Carpeta: img/A-498/   |   Portada: index.html → data-gallery="A498"
