@@ -60,7 +60,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261119d" />
 </head>
 <body>
 
@@ -855,17 +855,37 @@
   </section>
 
   <!-- GALERÍA MODAL -->
-  <div id="galleryModal" class="gallery-modal hidden">
-    <button class="gallery-close" id="galleryClose">✕</button>
-    <button class="gallery-nav prev" id="galleryPrev">‹</button>
-    <button class="gallery-nav next" id="galleryNext">›</button>
-    <div class="gallery-stage">
-      <img id="galleryImg" src="" alt="" />
-    </div>
-    <div class="gallery-thumbs" id="galleryThumbs"></div>
-    <div class="gallery-footer">
-      <span class="gallery-counter" id="galleryCounter"></span>
-      <p class="gallery-caption" id="galleryCaption"></p>
+  <div id="galleryModal" class="gallery-modal hidden" role="dialog" aria-modal="true" aria-labelledby="gvTitle">
+    <header class="gv-bar">
+      <button class="gv-back" id="galleryClose" aria-label="Volver a proyectos">← Proyectos</button>
+      <span class="gv-pos" id="gvPos"></span>
+      <button class="gv-x" id="galleryCloseX" aria-label="Cerrar">✕</button>
+    </header>
+    <div class="gv-body">
+      <div class="gv-main">
+        <nav class="gv-tabs" id="gvTabs" aria-label="Tipo de imagen"></nav>
+        <div class="gv-stage-wrap">
+          <button class="gallery-nav prev" id="galleryPrev" aria-label="Anterior">‹</button>
+          <div class="gallery-stage" id="gvStage"></div>
+          <button class="gallery-nav next" id="galleryNext" aria-label="Siguiente">›</button>
+        </div>
+        <div class="gv-caption-row">
+          <p class="gallery-caption" id="galleryCaption"></p>
+          <span class="gallery-counter" id="galleryCounter"></span>
+        </div>
+        <div class="gallery-thumbs" id="galleryThumbs"></div>
+      </div>
+      <aside class="gv-info">
+        <span class="gv-cat" id="gvCat"></span>
+        <h2 class="gv-title" id="gvTitle"></h2>
+        <p class="gv-text" id="gvText"></p>
+        <ul class="gv-facts" id="gvFacts"></ul>
+        <a class="gv-cta" id="gvCta" href="#" target="_blank" rel="noopener">Consultar por un proyecto así</a>
+        <div class="gv-next" id="gvNextWrap">
+          <button class="gv-proj prev" id="gvPrevProj"><small>Obra anterior</small><span></span></button>
+          <button class="gv-proj next" id="gvNextProj"><small>Siguiente obra</small><span></span></button>
+        </div>
+      </aside>
     </div>
   </div>
 
@@ -884,6 +904,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261119d"></script>
 </body>
 </html>

@@ -107,6 +107,12 @@ const galleries = {
     { type: 'img', src: 'img/lomas-padel/03_piel_perforada.jpg', caption: 'Complejo Lomas Padel — Piel de chapa perforada y vidrio · Alta Gracia, 2026' },
     { type: 'img', src: 'img/lomas-padel/05_interior_canchas.jpg', caption: 'Complejo Lomas Padel — Interior de las canchas · Alta Gracia, 2026' },
     { type: 'img', src: 'img/lomas-padel/04_primer_nivel.jpg', caption: 'Complejo Lomas Padel — Canchas vistas desde el primer nivel · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/lomas-padel/tecnico-01.jpg', caption: 'Complejo Lomas Padel — Estructura de acero · 11 pórticos con cabriadas de 25 m de luz, cada 4,75 m' },
+    { type: 'img', src: 'img/lomas-padel/tecnico-02.jpg', caption: 'Complejo Lomas Padel — Planta baja · Cuatro canchas bajo una sola cubierta y el bloque de acceso y servicios' },
+    { type: 'img', src: 'img/lomas-padel/tecnico-03.jpg', caption: 'Complejo Lomas Padel — Primer nivel +3,90 · Un nivel que mira a las canchas a través del vidrio' },
+    { type: 'img', src: 'img/lomas-padel/tecnico-04.jpg', caption: 'Complejo Lomas Padel — Corte transversal · Cabriadas Pratt de 25 m y 2 m de canto, a dos aguas' },
+    { type: 'img', src: 'img/lomas-padel/tecnico-05.jpg', caption: 'Complejo Lomas Padel — Detalle del reticulado de la cabriada' },
+    { type: 'img', src: 'img/lomas-padel/tecnico-06.jpg', caption: 'Complejo Lomas Padel — Modelo BIM en Revit · Base de cada imagen del proyecto' },
   ],
   // ── IMADEA · Templo evangélico · Barrio La Perla, Alta Gracia ──────────
   // Carpeta: img/imadea/ + video/imadea/   |   Portada: index.html → data-gallery="IMADEA"
@@ -122,6 +128,12 @@ const galleries = {
     { type: 'img', src: 'img/imadea/render-08.jpg', caption: 'Templo IMADEA — Galería pastoral · Acceso a la cochera y la casa pastoral · Alta Gracia, 2026' },
     { type: 'img', src: 'img/imadea/render-09.jpg', caption: 'Templo IMADEA — Secretaría de la iglesia · Alta Gracia, 2026' },
     { type: 'img', src: 'img/imadea/render-10.jpg', caption: 'Templo IMADEA — Oficina pastoral · Reuniones y consejería · Alta Gracia, 2026' },
+    { type: 'img', src: 'img/imadea/tecnico-01.jpg', caption: 'Templo IMADEA — Axonometría del modelo BIM · Atrio, nave y bloque de apoyo' },
+    { type: 'img', src: 'img/imadea/tecnico-02.jpg', caption: 'Templo IMADEA — Planta baja · Atrio, santuario para ≈ 64 personas, sector pastoral, salas y patio de comunión' },
+    { type: 'img', src: 'img/imadea/tecnico-03.jpg', caption: 'Templo IMADEA — Planta alta · Casa pastoral con balcón al patio y patio interno' },
+    { type: 'img', src: 'img/imadea/tecnico-04.jpg', caption: 'Templo IMADEA — Corte transversal · Cabriadas de tubo sobre la nave, 4,00 m libres' },
+    { type: 'img', src: 'img/imadea/tecnico-05.jpg', caption: 'Templo IMADEA — Corte longitudinal · Atrio, nave en doble altura y bloque de apoyo con la vivienda arriba' },
+    { type: 'img', src: 'img/imadea/tecnico-06.jpg', caption: 'Templo IMADEA — Fachada principal · Bloque visto con el nombre de la iglesia y el logo en relieve' },
   ],
 
   // ── A-498 · Armenia 498 · Córdoba ─────────────────────────────────────────
@@ -554,87 +566,155 @@ const galleries = {
   ]
 };
 
-const modal     = document.getElementById('galleryModal');
-const modalImg  = document.getElementById('galleryImg');
-const caption   = document.getElementById('galleryCaption');
-const thumbsEl  = document.getElementById('galleryThumbs');
-let currentGallery = [], currentIndex = 0;
+// ===== VISOR DE OBRA =====
+// Pestañas Recorrido / Renders / Técnico / Obra (se arman solas por tipo de archivo),
+// ficha del proyecto (tomada de la tarjeta + FICHAS) y salida a la obra siguiente o a WhatsApp.
+const FICHAS = {
+  IMADEA: { texto: 'Un lote entre medianeras de 16 × 32 m ordenado en tres franjas: el atrio al frente, la nave de culto en doble altura y, al fondo, el bloque de apoyo con salas, sector pastoral y la casa del pastor en planta alta.' },
+  LOMASPADEL: { texto: 'Cuatro canchas bajo una sola cubierta: once pórticos de acero con cabriadas de 25 m de luz libre, sin columnas intermedias. Al frente, un bloque de dos niveles con el acceso, los servicios y un primer nivel que mira a las canchas.' },
+  // galerías que no tienen tarjeta en el portfolio
+  BIM: { titulo: 'Documentación BIM', cat: 'Proyecto ejecutivo · Instalaciones' },
+  GERMANBANDUCCI: { titulo: 'Lomas de la Estancia', cat: 'Desarrollo · Loteo' },
+  ERCILIA1: { titulo: 'Ercilia I', cat: 'Dirección de obra' },
+  ERCILIA2: { titulo: 'Ercilia II', cat: 'Dirección de obra' },
+  IRIS2: { titulo: 'Iris II', cat: 'Dirección de obra' },
+};
+const GRUPOS = [['recorrido', 'Recorrido'], ['renders', 'Renders'], ['tecnico', 'Técnico'], ['obra', 'Obra']];
+const WA = 'https://wa.me/5493516113457?text=';
 
-function openGallery(key, index = 0) {
-  currentGallery = galleries[key] || [];
-  if (!currentGallery.length) return;
-  thumbsEl.innerHTML = currentGallery.map((item, i) => {
-    const thumb = item.type === 'video'
-      ? `<div class="thumb-video ${i === index ? 'active' : ''}" data-i="${i}">▶</div>`
-      : `<img src="${item.src}" class="${i === index ? 'active' : ''}" data-i="${i}" alt="" />`;
-    return thumb;
-  }).join('');
-  thumbsEl.querySelectorAll('[data-i]').forEach(t =>
-    t.addEventListener('click', () => showSlide(+t.dataset.i))
-  );
-  showSlide(index);
-  modal.style.display = ''; // limpiar cualquier inline style residual
+function grupoDe(it) {
+  if (it.group) return it.group;
+  if (it.type === 'video') return 'recorrido';
+  const src = it.src.toLowerCase(), cap = (it.caption || '').toLowerCase();
+  // primero manda el nombre del archivo; el epígrafe solo desempata
+  if (/lamina|plano|tecnico|conforme|corte|planta/.test(src)) return 'tecnico';
+  if (/(^|\/|-)obra|terminaciones/.test(src)) return 'obra';
+  if (/lámina|plano|corte [a-z]|axonom/.test(cap)) return 'tecnico';
+  if (/avance de obra/.test(cap)) return 'obra';
+  return 'renders';
+}
+
+const modal    = document.getElementById('galleryModal');
+const stage    = document.getElementById('gvStage');
+const caption  = document.getElementById('galleryCaption');
+const counter  = document.getElementById('galleryCounter');
+const thumbsEl = document.getElementById('galleryThumbs');
+const tabsEl   = document.getElementById('gvTabs');
+let items = [], idx = 0, grupoActual = '';
+
+function tarjeta(key) { return document.querySelector(`.project-card[data-gallery="${key}"]`); }
+function obrasVisibles() {
+  return [...document.querySelectorAll('.project-card[data-gallery]')].filter(c => c.style.display !== 'none');
+}
+
+function openGallery(key, index = null) {
+  const lista = galleries[key] || [];
+  if (!lista.length) return;
+  // orden: por pestaña, respetando el orden original dentro de cada una
+  items = GRUPOS.flatMap(([g]) => lista.filter(it => grupoDe(it) === g).map(it => ({ ...it, g })));
+  if (index !== null && lista[index]) idx = items.findIndex(it => it.src === lista[index].src);
+  else idx = Math.max(0, items.findIndex(it => it.g === 'renders'));
+  pintarFicha(key, lista);
+  tabsEl.innerHTML = GRUPOS.filter(([g]) => items.some(it => it.g === g)).map(([g, n]) =>
+    `<button class="gv-tab" data-g="${g}">${n}<small>${items.filter(it => it.g === g).length}</small></button>`).join('');
+  tabsEl.style.display = tabsEl.children.length > 1 ? '' : 'none';
+  tabsEl.querySelectorAll('.gv-tab').forEach(b =>
+    b.addEventListener('click', () => mostrar(items.findIndex(it => it.g === b.dataset.g))));
+  grupoActual = '';
+  mostrar(idx);
   modal.classList.remove('hidden');
+  modal.scrollTop = 0;
   document.body.style.overflow = 'hidden';
 }
 
-function showSlide(index) {
-  currentIndex = (index + currentGallery.length) % currentGallery.length;
-  const item = currentGallery[currentIndex];
-  const stage = document.querySelector('.gallery-stage');
-  const counterEl = document.getElementById('galleryCounter');
+function pintarFicha(key, lista) {
+  const card = tarjeta(key);
+  const f = FICHAS[key] || {};
+  const titulo = card ? card.querySelector('h3').textContent.trim() : (f.titulo || (lista[0].caption || '').split(' — ')[0]);
+  document.getElementById('gvTitle').textContent = titulo;
+  document.getElementById('gvCat').textContent = card ? card.querySelector('.project-cat').textContent.trim() : (f.cat || '');
+  document.getElementById('gvText').textContent = (FICHAS[key] && FICHAS[key].texto) || '';
+  const p = card && card.querySelector('.project-info p');
+  const datos = p ? p.textContent.split(' · ').map(s => s.trim()).filter(Boolean) : [];
+  document.getElementById('gvFacts').innerHTML = datos.map(d => `<li>${d}</li>`).join('');
+  document.getElementById('gvCta').href = WA + encodeURIComponent(`Hola Fernando, vi el proyecto "${titulo}" en tu web y quería consultarte por un proyecto.`);
+  const obras = obrasVisibles(), i = obras.indexOf(card);
+  const poner = (btn, c) => {
+    btn.hidden = !c;
+    if (c) { btn.querySelector('span').textContent = c.querySelector('h3').textContent.trim(); btn.onclick = () => openGallery(c.dataset.gallery); }
+  };
+  poner(document.getElementById('gvPrevProj'), i > 0 ? obras[i - 1] : null);
+  poner(document.getElementById('gvNextProj'), i >= 0 && i < obras.length - 1 ? obras[i + 1] : null);
+  document.getElementById('gvPos').textContent = i >= 0 ? `Obra ${i + 1} de ${obras.length}` : '';
+}
 
-  // Detener video anterior si existe
-  const oldVideo = stage.querySelector('video');
-  if (oldVideo) oldVideo.pause();
-
+function mostrar(i) {
+  idx = (i + items.length) % items.length;
+  const it = items[idx];
+  const old = stage.querySelector('video'); if (old) old.pause();
+  if (it.g !== grupoActual) {           // cambio de pestaña: rehacer miniaturas
+    grupoActual = it.g;
+    tabsEl.querySelectorAll('.gv-tab').forEach(b => b.classList.toggle('active', b.dataset.g === it.g));
+    thumbsEl.innerHTML = items.map((x, k) => x.g !== it.g ? '' : x.type === 'video'
+      ? `<div class="thumb-video" data-k="${k}">▶</div>`
+      : `<img src="${x.src}" data-k="${k}" alt="" loading="lazy" />`).join('');
+    thumbsEl.querySelectorAll('[data-k]').forEach(t => t.addEventListener('click', () => mostrar(+t.dataset.k)));
+  }
   stage.style.opacity = 0;
   setTimeout(() => {
-    if (item.type === 'video') {
-      stage.innerHTML = `<video controls autoplay src="${item.src}" style="max-width:100%;max-height:100%;"></video>`;
-    } else {
-      stage.innerHTML = `<img id="galleryImg" src="${item.src}" alt="" style="max-height: 45vh; width: auto;" />`;
-    }
-    caption.textContent = item.caption;
-    counterEl.textContent = `${currentIndex + 1} / ${currentGallery.length}`;
+    stage.innerHTML = it.type === 'video'
+      ? `<video controls autoplay playsinline src="${it.src}"></video>`
+      : `<img src="${it.src}" alt="${(it.caption || '').replace(/"/g, '')}" class="${it.g === 'tecnico' ? 'tecnico' : ''}" />`;
+    const partes = (it.caption || '').split(' — ');
+    const txt = partes.length > 1 ? partes.slice(1).join(' — ') : partes[0];
+    const [cabeza, ...resto] = txt.split(' · ');
+    caption.innerHTML = `<strong>${cabeza}</strong>${resto.length ? ' · ' + resto.join(' · ') : ''}`;
+    const delGrupo = items.filter(x => x.g === it.g);
+    counter.textContent = `${delGrupo.indexOf(it) + 1} / ${delGrupo.length}`;
     stage.style.opacity = 1;
-  }, 150);
-
-  thumbsEl.querySelectorAll('[data-i]').forEach((t, i) =>
-    t.classList.toggle('active', i === currentIndex)
-  );
+  }, 120);
+  thumbsEl.querySelectorAll('[data-k]').forEach(t => {
+    const on = +t.dataset.k === idx; t.classList.toggle('active', on);
+    if (on) t.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+  });
+  [1, -1].forEach(d => { const n = items[(idx + d + items.length) % items.length]; if (n && n.type === 'img') new Image().src = n.src; });
 }
 
 function closeGallery() {
+  const v = stage.querySelector('video'); if (v) v.pause();
   modal.classList.add('hidden');
   document.body.style.overflow = '';
 }
 
 document.getElementById('galleryClose').addEventListener('click', closeGallery);
-document.getElementById('galleryPrev').addEventListener('click', () => showSlide(currentIndex - 1));
-document.getElementById('galleryNext').addEventListener('click', () => showSlide(currentIndex + 1));
+document.getElementById('galleryCloseX').addEventListener('click', closeGallery);
+document.getElementById('galleryPrev').addEventListener('click', () => mostrar(idx - 1));
+document.getElementById('galleryNext').addEventListener('click', () => mostrar(idx + 1));
 document.addEventListener('keydown', e => {
   if (modal.classList.contains('hidden')) return;
-  if (e.key === 'ArrowRight') showSlide(currentIndex + 1);
-  if (e.key === 'ArrowLeft')  showSlide(currentIndex - 1);
+  if (e.key === 'ArrowRight') mostrar(idx + 1);
+  if (e.key === 'ArrowLeft')  mostrar(idx - 1);
   if (e.key === 'Escape')     closeGallery();
 });
-modal.addEventListener('click', e => { if (e.target === modal) closeGallery(); });
+let tx = null;
+stage.addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, { passive: true });
+stage.addEventListener('touchend', e => {
+  if (tx === null) return;
+  const dx = e.changedTouches[0].clientX - tx; tx = null;
+  if (Math.abs(dx) > 50) mostrar(idx + (dx < 0 ? 1 : -1));
+});
 
 document.querySelectorAll('.gallery-trigger').forEach(el => {
   el.addEventListener('click', e => {
-    e.preventDefault();
-    const index = el.dataset.index ? +el.dataset.index : 0;
-    openGallery(el.dataset.gallery, index);
+    e.preventDefault(); e.stopPropagation();
+    openGallery(el.dataset.gallery, el.dataset.index ? +el.dataset.index : null);
   });
 });
-
-// Click en cualquier parte de la project-card abre la galería
 document.querySelectorAll('.project-card[data-gallery]').forEach(card => {
   card.style.cursor = 'pointer';
   card.addEventListener('click', e => {
-    if (e.target.closest('a')) return; // dejar que los links funcionen normal
-    openGallery(card.dataset.gallery, 0);
+    if (e.target.closest('a')) return;
+    openGallery(card.dataset.gallery);
   });
 });
 
