@@ -60,7 +60,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261120" />
+  <link rel="stylesheet" href="styles.css?v=20261125d" />
 </head>
 <body>
 
@@ -74,6 +74,7 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#interactivo">Interactivo</a></li>
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#desarrolladores">Desarrollistas</a></li>
         <li><a href="#contacto" class="btn-nav">Contacto</a></li>
@@ -557,6 +558,53 @@
     </div>
   </section>
 
+  <!-- RECORRIDO INTERACTIVO (Unreal Engine 5) -->
+  <section id="interactivo" class="section section-dark">
+    <div class="container">
+      <div class="section-header light">
+        <p class="section-tag">Recorrido interactivo · Unreal Engine 5</p>
+        <h2>Tu casa, antes de construirla, como un videojuego</h2>
+        <p class="section-desc">Del modelo BIM pasamos a un recorrido en tiempo real con el motor de los videojuegos. No es un video ni un render: el cliente camina su casa, cambia materiales y muebles y entiende los espacios antes de que exista.</p>
+      </div>
+
+      <div class="ix-player">
+        <div class="ix-proys" id="ixProys"></div>
+        <div class="ix-tabs" id="ixTabs" role="tablist"></div>
+        <video id="ixVideo" class="ix-video" controls playsinline preload="metadata"></video>
+        <p class="ix-cap" id="ixCap"></p>
+      </div>
+
+      <div class="ix-grid">
+        <div class="ix-card">
+          <span class="ix-num">01</span>
+          <h4>Diseñar con luz y materia reales</h4>
+          <p>Durante el diseño probamos volúmenes, aberturas y terminaciones con el sol y el clima en tiempo real. Las decisiones se ven antes de dibujarlas en detalle.</p>
+        </div>
+        <div class="ix-card">
+          <span class="ix-num">02</span>
+          <h4>El cliente elige en vivo</h4>
+          <p>Pisos, revestimientos, muebles de cocina, placares y puertas cambian con un clic, en el mismo ambiente. Se decide en la pantalla, no en la obra.</p>
+        </div>
+        <div class="ix-card">
+          <span class="ix-num">03</span>
+          <h4>Entender el espacio como en un juego</h4>
+          <p>Recorrido en primera persona, a la altura de los ojos, o en tercera persona con un personaje a escala. Con un botón se salta a cada ambiente o se ve la planta en 3D sin techo.</p>
+        </div>
+        <div class="ix-card">
+          <span class="ix-num">04</span>
+          <h4>Para vender y para obra</h4>
+          <p>Fichas con superficies de cada unidad, galería de renders y vista del conjunto. El recorrido se entrega para usarlo en una computadora, ideal para desarrollistas.</p>
+        </div>
+      </div>
+
+      <ul class="ix-chips">
+        <li>Primera y tercera persona</li><li>Cambio de materiales y mobiliario</li><li>Sol y clima en tiempo real</li>
+        <li>Planta 3D sin techo</li><li>Fichas por unidad</li><li>Hecho con Unreal Engine 5</li>
+      </ul>
+      <div style="text-align:center;margin-top:40px;"><a href="#contacto" class="btn-primary ix-btn">Quiero un recorrido de mi proyecto</a></div>
+    </div>
+  </section>
+
   <!-- SERVICIOS -->
   <section id="servicios" class="section">
     <div class="container">
@@ -904,6 +952,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=20261120"></script>
+  <script src="script.js?v=20261125e"></script>
 </body>
 </html>
