@@ -549,3 +549,11 @@ p { color: var(--gray-600); line-height: 1.75; }
 .ix-proys:empty { display: none; }
 .ix-proy { background: none; border: none; border-bottom: 2px solid transparent; color: var(--gray-400); font: 500 .95rem var(--font-sans); padding: 4px 2px; cursor: pointer; }
 .ix-proy.active { color: var(--white); border-color: var(--white); }
+
+/* titulo de etapa en las miniaturas de Obra */
+.gallery-thumbs .thumb-etapa {
+  flex: none; width: 112px; height: 56px; padding: 4px 8px; box-sizing: border-box;
+  display: flex; align-items: center; font-size: 0.66rem; line-height: 1.25; letter-spacing: 0.04em;
+  text-transform: uppercase; color: var(--white); background: var(--black);
+}
+.gv-etapa { display: block; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gray-400); margin-bottom: 4px; }

@@ -146,15 +146,25 @@ const galleries = {
     { type: 'video', src: 'video/A-498/secuencia-01.mp4', caption: 'Armenia 498 — Secuencia animada · Recorrido del conjunto · Alta Gracia, 2026' },
     { type: 'img',   src: 'img/A-498/maqueta-01.jpg',   caption: 'Armenia 498 — Maqueta de estudio · Conjunto modular de 6 unidades · Alta Gracia, 2026' },
     { type: 'img',   src: 'img/A-498/lamina-diseno.jpg', caption: 'Armenia 498 — Lámina conceptual · Planta, Sección, Axonométrico y Materialidad · Alta Gracia, 2026' },
-    { type: 'img',   src: 'img/A-498/obra-03.jpg',      caption: 'Armenia 498 — Losa de fundación · Armadura en ejecución · Alta Gracia, 2026' },
-    { type: 'img',   src: 'img/A-498/obra-04.jpg',      caption: 'Armenia 498 — Inicio de obra · Fundaciones y replanteo · Alta Gracia, 2026' },
-    { type: 'img',   src: 'img/A-498/obra-05.jpg',      caption: 'Armenia 498 — Platea · Armadura y arranque de columnas · Mayo 2026' },
-    { type: 'img',   src: 'img/A-498/obra-06.jpg',      caption: 'Armenia 498 — Platea · Vista general antes del llenado · Mayo 2026' },
-    { type: 'img',   src: 'img/A-498/obra-07.jpg',      caption: 'Armenia 498 — Avance de obra · Conjunto de unidades en mampostería · Septiembre 2026' },
-    { type: 'img',   src: 'img/A-498/obra-08.jpg',      caption: 'Armenia 498 — Estructura de hormigón y mampostería de ladrillo · Septiembre 2026' },
-    { type: 'img',   src: 'img/A-498/obra-09.jpg',      caption: 'Armenia 498 — Frente de unidad · Columnas, vigas y cerramientos · Septiembre 2026' },
-    { type: 'img',   src: 'img/A-498/obra-10.jpg',      caption: 'Armenia 498 — Primera losa · Viguetas y bloques · Septiembre 2026' },
-    { type: 'img',   src: 'img/A-498/obra-11.jpg',      caption: 'Armenia 498 — Vista desde planta alta · Septiembre 2026' },
+    { type: 'img',   src: 'img/A-498/obra-03.jpg',      etapa: 'Mayo 2026 · Fundaciones y platea', caption: 'Armenia 498 — Losa de fundación · Armadura en ejecución · Alta Gracia, 2026' },
+    { type: 'img',   src: 'img/A-498/obra-04.jpg',      etapa: 'Mayo 2026 · Fundaciones y platea', caption: 'Armenia 498 — Inicio de obra · Fundaciones y replanteo · Alta Gracia, 2026' },
+    { type: 'img',   src: 'img/A-498/obra-05.jpg',      etapa: 'Mayo 2026 · Fundaciones y platea', caption: 'Armenia 498 — Platea · Armadura y arranque de columnas · Mayo 2026' },
+    { type: 'img',   src: 'img/A-498/obra-06.jpg',      etapa: 'Mayo 2026 · Fundaciones y platea', caption: 'Armenia 498 — Platea · Vista general antes del llenado · Mayo 2026' },
+    { type: 'img',   src: 'img/A-498/obra-07.jpg',      etapa: 'Septiembre 2026 · Estructura y mampostería', caption: 'Armenia 498 — Avance de obra · Conjunto de unidades en mampostería · Septiembre 2026' },
+    { type: 'img',   src: 'img/A-498/obra-08.jpg',      etapa: 'Septiembre 2026 · Estructura y mampostería', caption: 'Armenia 498 — Estructura de hormigón y mampostería de ladrillo · Septiembre 2026' },
+    { type: 'img',   src: 'img/A-498/obra-09.jpg',      etapa: 'Septiembre 2026 · Estructura y mampostería', caption: 'Armenia 498 — Frente de unidad · Columnas, vigas y cerramientos · Septiembre 2026' },
+    { type: 'img',   src: 'img/A-498/obra-10.jpg',      etapa: 'Septiembre 2026 · Estructura y mampostería', caption: 'Armenia 498 — Primera losa · Viguetas y bloques · Septiembre 2026' },
+    { type: 'img',   src: 'img/A-498/obra-11.jpg',      etapa: 'Septiembre 2026 · Estructura y mampostería', caption: 'Armenia 498 — Vista desde planta alta · Septiembre 2026' },
+    { type: 'img',   src: 'img/A-498/obra-12.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Unidad terminada en obra gris · Revoque grueso exterior completo' },
+    { type: 'img',   src: 'img/A-498/obra-13.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Volumen de planta alta en voladizo · Revoque grueso exterior' },
+    { type: 'img',   src: 'img/A-498/obra-14.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Vista lateral del conjunto · Revoque grueso terminado' },
+    { type: 'img',   src: 'img/A-498/obra-15.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Conjunto de unidades desde el fondo · Revoque grueso exterior' },
+    { type: 'img',   src: 'img/A-498/obra-16.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Frente sobre calle Armenia · Avance general' },
+    { type: 'img',   src: 'img/A-498/obra-17.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Baño · Desagües cloacales y ventilaciones en ejecución' },
+    { type: 'img',   src: 'img/A-498/obra-18.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Baño · Cañerías de agua embutidas y bajada cloacal' },
+    { type: 'img',   src: 'img/A-498/obra-19.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Instalación cloacal · Ramales y ventilación en contrapiso' },
+    { type: 'img',   src: 'img/A-498/obra-20.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Circulación interior · Revoque grueso y cielorrasos terminados' },
+    { type: 'img',   src: 'img/A-498/obra-21.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Interior planta baja · Comienzo de instalaciones sanitarias' },
     { type: 'video', src: 'video/A-498/anim-01.mp4',    caption: 'Armenia 498 — Animación · Recorrido exterior 01' },
     { type: 'video', src: 'video/A-498/anim-02.mp4',    caption: 'Armenia 498 — Animación · Recorrido exterior 02' },
     { type: 'video', src: 'video/A-498/anim-03.mp4',    caption: 'Armenia 498 — Animación · Recorrido exterior 03' },
@@ -678,9 +688,15 @@ function mostrar(i) {
   if (it.g !== grupoActual) {           // cambio de pestaña: rehacer miniaturas
     grupoActual = it.g;
     tabsEl.querySelectorAll('.gv-tab').forEach(b => b.classList.toggle('active', b.dataset.g === it.g));
-    thumbsEl.innerHTML = items.map((x, k) => x.g !== it.g ? '' : x.type === 'video'
-      ? `<div class="thumb-video" data-k="${k}"${x.poster ? ` style="background-image:url('${x.poster}')"` : ''}>▶</div>`
-      : `<img src="${x.src}" data-k="${k}" alt="" loading="lazy" />`).join('');
+    let etapaPrev = '';
+    thumbsEl.innerHTML = items.map((x, k) => {
+      if (x.g !== it.g) return '';
+      const rot = x.etapa && x.etapa !== etapaPrev ? `<div class="thumb-etapa">${x.etapa.replace(' · ', '<br>')}</div>` : '';
+      if (x.etapa) etapaPrev = x.etapa;
+      return rot + (x.type === 'video'
+        ? `<div class="thumb-video" data-k="${k}"${x.poster ? ` style="background-image:url('${x.poster}')"` : ''}>▶</div>`
+        : `<img src="${x.src}" data-k="${k}" alt="" loading="lazy" />`);
+    }).join('');
     thumbsEl.querySelectorAll('[data-k]').forEach(t => t.addEventListener('click', () => mostrar(+t.dataset.k)));
   }
   stage.style.opacity = 0;
@@ -691,7 +707,7 @@ function mostrar(i) {
     const partes = (it.caption || '').split(' — ');
     const txt = partes.length > 1 ? partes.slice(1).join(' — ') : partes[0];
     const [cabeza, ...resto] = txt.split(' · ');
-    caption.innerHTML = `<strong>${cabeza}</strong>${resto.length ? ' · ' + resto.join(' · ') : ''}`;
+    caption.innerHTML = (it.etapa ? `<span class="gv-etapa">${it.etapa}</span>` : '') + `<strong>${cabeza}</strong>${resto.length ? ' · ' + resto.join(' · ') : ''}`;
     const delGrupo = items.filter(x => x.g === it.g);
     counter.textContent = `${delGrupo.indexOf(it) + 1} / ${delGrupo.length}`;
     stage.style.opacity = 1;
