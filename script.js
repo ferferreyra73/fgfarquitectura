@@ -114,6 +114,19 @@ const galleries = {
     { type: 'img', src: 'img/lomas-padel/tecnico-05.jpg', caption: 'Complejo Lomas Padel — Detalle del reticulado de la cabriada' },
     { type: 'img', src: 'img/lomas-padel/tecnico-06.jpg', caption: 'Complejo Lomas Padel — Modelo BIM en Revit · Base de cada imagen del proyecto' },
   ],
+  // ── Prototipo de peaje automático · Córdoba (cliente: Elías Bisio) ──────
+  // Carpeta: img/peaje/ + video/peaje/   |   Portada: index.html → data-gallery="PEAJE"
+  PEAJE: [
+    { type: 'img', src: 'img/peaje/render-01.jpg', caption: 'Prototipo de peaje automático — Vista aérea de la estación · Córdoba, 2026' },
+    { type: 'video', src: 'video/peaje/recorrido.mp4', caption: 'Prototipo de peaje automático — Animación de las cuatro formas de pago: TAG, patente, tarjeta y QR · Córdoba, 2026' },
+    { type: 'img', src: 'img/peaje/render-02.jpg', caption: 'Prototipo de peaje automático — Llegada a la estación · Carriles con barrera y semáforo · Córdoba, 2026' },
+    { type: 'img', src: 'img/peaje/render-03.jpg', caption: 'Prototipo de peaje automático — TAG · La antena lee el sticker del parabrisas y la barrera se abre sin detenerse' },
+    { type: 'img', src: 'img/peaje/render-04.jpg', caption: 'Prototipo de peaje automático — Lectura de patente · La cámara OCR identifica el vehículo' },
+    { type: 'img', src: 'img/peaje/render-05.jpg', caption: 'Prototipo de peaje automático — Código QR · El conductor paga desde el celular' },
+    { type: 'img', src: 'img/peaje/render-06.jpg', caption: 'Prototipo de peaje automático — Tótem de pago · Tarjeta sin contacto para vehículos no registrados' },
+    { type: 'img', src: 'img/peaje/render-07.jpg', caption: 'Prototipo de peaje automático — Camión · Tótem a la altura de la cabina' },
+    { type: 'img', src: 'img/peaje/render-08.jpg', caption: 'Prototipo de peaje automático — Salida del camión con la barrera abierta · Córdoba, 2026' },
+  ],
   // ── IMADEA · Templo evangélico · Barrio La Perla, Alta Gracia ──────────
   // Carpeta: img/imadea/ + video/imadea/   |   Portada: index.html → data-gallery="IMADEA"
   IMADEA: [
@@ -583,6 +596,7 @@ const galleries = {
 // Pestañas Recorrido / Renders / Técnico / Obra (se arman solas por tipo de archivo),
 // ficha del proyecto (tomada de la tarjeta + FICHAS) y salida a la obra siguiente o a WhatsApp.
 const FICHAS = {
+  PEAJE: { texto: 'Una estación de peaje sin cabinas ni cajeros: cada carril reconoce al vehículo y cobra solo. El auto con TAG pasa sin detenerse; en el siguiente la cámara lee la patente y el conductor paga con QR desde el celular; el vehículo no registrado paga en el tótem con tarjeta, y el camión escanea con el celular el QR que muestra el tótem. Todo se presentó en una animación 3D con las cuatro formas de pago.' },
   IMADEA: { texto: 'Un lote entre medianeras de 16 × 32 m ordenado en tres franjas: el atrio al frente, la nave de culto en doble altura y, al fondo, el bloque de apoyo con salas, sector pastoral y la casa del pastor en planta alta.' },
   LOMASPADEL: { texto: 'Cuatro canchas bajo una sola cubierta: once pórticos de acero con cabriadas de 25 m de luz libre, sin columnas intermedias. Al frente, un bloque de dos niveles con el acceso, los servicios y un primer nivel que mira a las canchas.' },
   A498: { texto: 'Seis unidades que se repiten como módulos de un mismo conjunto, con el hormigón visto y el ladrillo como únicos protagonistas. Proyecto y dirección de obra en BIM: la obra avanza sobre el mismo modelo con el que se diseñó. Con ese modelo se armó un recorrido interactivo en Unreal Engine 5, donde el cliente recorre su dúplex y elige materiales, colores y muebles antes de construir.' },
