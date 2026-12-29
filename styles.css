@@ -53,11 +53,11 @@ p { color: var(--gray-600); line-height: 1.75; }
 .btn-primary:hover { background: transparent; color: var(--black); }
 .btn-ghost {
   display: inline-block; padding: 14px 32px;
-  background: transparent; color: var(--white);
+  background: rgba(255,255,255,0.55); color: var(--black);
   font-size: 0.875rem; font-weight: 500; letter-spacing: 0.05em;
-  border: 1px solid rgba(255,255,255,0.4); transition: var(--transition);
+  border: 1px solid var(--black); transition: var(--transition);
 }
-.btn-ghost:hover { background: rgba(255,255,255,0.1); }
+.btn-ghost:hover { background: var(--black); color: var(--white); }
 .btn-full { width: 100%; text-align: center; }
 
 /* ===== NAVBAR ===== */
@@ -535,6 +535,21 @@ p { color: var(--gray-600); line-height: 1.75; }
 .ix-video { width: 100%; aspect-ratio: 16 / 9; background: #000; display: block; }
 .ix-cap { text-align: center; font-size: .85rem; margin-top: 12px; }
 .ix-cap a { color: var(--white); text-decoration: underline; }
+.ix-360 { position: relative; display: block; margin-top: 32px; overflow: hidden; color: var(--white); text-decoration: none; }
+.ix-360 img { width: 100%; height: 360px; object-fit: cover; display: block; transition: transform 0.8s ease; }
+.ix-360:hover img { transform: scale(1.03); }
+.ix-360-solo { margin-top: 0; }
+.ix-360-solo img { height: auto; aspect-ratio: 16 / 9; }
+.ix-360-solo .ix-360-txt { padding: 40px 56px; gap: 18px; }
+.ix-360-solo .ix-360-txt strong { font-size: 2.6rem; }
+.ix-360-solo .ix-360-txt > span { font-size: 1.1rem; max-width: 420px; }
+.ix-360-solo .ix-360-btn { font-size: 1.1rem; padding: 18px 34px; }
+.ix-360-txt { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 14px; padding: 32px 40px; background: linear-gradient(90deg, rgba(20,19,19,.88) 0%, rgba(20,19,19,.6) 48%, rgba(20,19,19,0) 82%); }
+.ix-360-txt strong { font: 400 2rem var(--font-serif); }
+.ix-360-txt > span { max-width: 380px; font-size: 1rem; line-height: 1.55; }
+.ix-360-btn { margin-top: 8px; padding: 16px 30px; background: var(--white); color: var(--black); font-size: 1rem; font-weight: 600; letter-spacing: .02em; transition: var(--transition); }
+.ix-360:hover .ix-360-btn { background: var(--gold); }
+@media (max-width: 560px) { .ix-360 img, .ix-360-solo img { height: auto; aspect-ratio: 16 / 10; } .ix-360 .ix-360-txt { position: static; padding: 24px 20px; background: #1f1e1e; } .ix-360-solo .ix-360-txt strong { font-size: 2rem; } .ix-360 .ix-360-btn { width: 100%; text-align: center; padding: 16px 10px; font-size: 1rem; } }
 .ix-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: #2a2a2a; border: 1px solid #2a2a2a; }
 .ix-card { background: var(--black); padding: 32px 26px; }
 .ix-num { display: block; font: 300 2rem var(--font-serif); color: var(--gray-600); margin-bottom: 14px; }

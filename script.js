@@ -157,7 +157,7 @@ const galleries = {
     { type: 'video', src: 'video/A-498/interactivo-3-vivir.mp4', poster: 'img/A-498/interactivo-3-vivir.jpg', caption: 'Armenia 498 — Recorrido interactivo · Vivirla antes de construirla: ambientes, iluminación y galería · Unreal Engine 5' },
     { type: 'img',   src: 'img/A-498/render-03.jpg',   caption: 'Armenia 498 — Fachada principal · Hormigón visto y ladrillo · Alta Gracia, 2026' },
     { type: 'video', src: 'video/A-498/secuencia-01.mp4', caption: 'Armenia 498 — Secuencia animada · Recorrido del conjunto · Alta Gracia, 2026' },
-    { type: 'img',   src: 'img/A-498/maqueta-01.jpg',   caption: 'Armenia 498 — Maqueta de estudio · Conjunto modular de 6 unidades · Alta Gracia, 2026' },
+    { type: 'img',   src: 'img/A-498/maqueta-01.jpg',   caption: 'Armenia 498 — Maqueta de estudio · Conjunto modular de 4 dúplex · Alta Gracia, 2026' },
     { type: 'img',   src: 'img/A-498/lamina-diseno.jpg', caption: 'Armenia 498 — Lámina conceptual · Planta, Sección, Axonométrico y Materialidad · Alta Gracia, 2026' },
     { type: 'img',   src: 'img/A-498/obra-03.jpg',      etapa: 'Mayo 2026 · Fundaciones y platea', caption: 'Armenia 498 — Losa de fundación · Armadura en ejecución · Alta Gracia, 2026' },
     { type: 'img',   src: 'img/A-498/obra-04.jpg',      etapa: 'Mayo 2026 · Fundaciones y platea', caption: 'Armenia 498 — Inicio de obra · Fundaciones y replanteo · Alta Gracia, 2026' },
@@ -599,7 +599,7 @@ const FICHAS = {
   PEAJE: { texto: 'Una estación de peaje sin cabinas ni cajeros: cada carril reconoce al vehículo y cobra solo. El auto con TAG pasa sin detenerse; en el siguiente la cámara lee la patente y el conductor paga con QR desde el celular; el vehículo no registrado paga en el tótem con tarjeta, y el camión escanea con el celular el QR que muestra el tótem. Todo se presentó en una animación 3D con las cuatro formas de pago.' },
   IMADEA: { texto: 'Un lote entre medianeras de 16 × 32 m ordenado en tres franjas: el atrio al frente, la nave de culto en doble altura y, al fondo, el bloque de apoyo con salas, sector pastoral y la casa del pastor en planta alta.' },
   LOMASPADEL: { texto: 'Cuatro canchas bajo una sola cubierta: once pórticos de acero con cabriadas de 25 m de luz libre, sin columnas intermedias. Al frente, un bloque de dos niveles con el acceso, los servicios y un primer nivel que mira a las canchas.' },
-  A498: { texto: 'Seis unidades que se repiten como módulos de un mismo conjunto, con el hormigón visto y el ladrillo como únicos protagonistas. Proyecto y dirección de obra en BIM: la obra avanza sobre el mismo modelo con el que se diseñó. Con ese modelo se armó un recorrido interactivo en Unreal Engine 5, donde el cliente recorre su dúplex y elige materiales, colores y muebles antes de construir.' },
+  A498: { texto: 'Cuatro dúplex que se repiten como módulos de un mismo conjunto, con el hormigón visto y el ladrillo como únicos protagonistas. Proyecto y dirección de obra en BIM: la obra avanza sobre el mismo modelo con el que se diseñó. Con ese modelo se armó un recorrido interactivo en Unreal Engine 5, donde el cliente recorre su dúplex y elige materiales, colores y muebles antes de construir.' },
   COSTAAZUL: { texto: 'Una casa que vuela sobre la ladera: el volumen principal se proyecta en voladizo para ganar vistas, mientras la piscina y el deck se abren al paisaje. Hormigón, madera y piedra resuelven tres niveles que acompañan la pendiente.' },
   OMARBDU: { texto: 'Tres niveles escalonados sobre la ladera, en piedra partida, hormigón y madera. El trabajo abarcó también el diseño interior completo, de la cocina en mármol verde y nogal a la biblioteca, y llegó hasta el plano conforme a obra.' },
   G133: { texto: 'Una casa que se ancla al terreno en lugar de imponerse: lamas verticales, vidrio y hormigón ordenan la fachada, y hacia atrás se abren la piscina lap y el patio. Arquitectura ejecutiva completa y dirección de obra.' },
@@ -791,13 +791,12 @@ sections.forEach(s => scrollSpy.observe(s));
 
 // ── Recorrido interactivo (sección #interactivo) ──
 // Para sumar otra obra (pádel, templo...): agregar un objeto a INTERACTIVOS.
+// Si la obra tiene recorrido 360, va en "recorrido" y aparece solo el cartel con el botón.
 // Si hay más de una obra, aparecen solos los botones para elegir la obra.
 const INTERACTIVOS = [
-  { obra: 'Armenia 498', galeria: 'A498', texto: 'Ejemplo real: Armenia 498, 4 dúplex en Alta Gracia', videos: [
-    { titulo: 'Entender el proyecto',         src: 'video/A-498/interactivo-1-entender.mp4', poster: 'img/A-498/interactivo-1-entender.jpg' },
-    { titulo: 'El cliente elige',             src: 'video/A-498/interactivo-2-elegir.mp4',   poster: 'img/A-498/interactivo-2-elegir.jpg' },
-    { titulo: 'Vivirla antes de construirla', src: 'video/A-498/interactivo-3-vivir.mp4',    poster: 'img/A-498/interactivo-3-vivir.jpg' },
-  ] },
+  { obra: 'Armenia 498', galeria: 'A498', texto: 'Ejemplo real: Armenia 498, 4 dúplex en Alta Gracia',
+    recorrido: { url: 'armenia-498/', foto: 'armenia-498/img/foto_00.webp', titulo: 'Entrá y recorrelo', texto: 'Caminá por los cuatro dúplex ambiente por ambiente, de día y de noche. Anda en la computadora, la tablet y el teléfono.', boton: 'Recorrer Armenia 498 en 360°' },
+    videos: [] },
 ];
 (function () {
   const vid = document.getElementById('ixVideo'); if (!vid) return;
@@ -808,12 +807,16 @@ const INTERACTIVOS = [
     vid.poster = v.poster; vid.src = v.src; if (play) vid.play().catch(() => {});
   };
   const obra = (p, play) => {
+    const hay = p.videos.length > 0;   // sin videos queda solo el recorrido, en grande
+    vid.style.display = tabs.style.display = hay ? '' : 'none';
     proys.querySelectorAll('.ix-proy').forEach(b => b.classList.toggle('active', b.textContent === p.obra));
     tabs.innerHTML = p.videos.map(v => `<button class="ix-tab">${v.titulo}</button>`).join('');
     tabs.querySelectorAll('.ix-tab').forEach((b, i) => b.addEventListener('click', () => ver(p, i, true)));
     cap.innerHTML = `${p.texto} · <a href="#" data-g="${p.galeria}">ver la obra →</a>`;
     cap.querySelector('a').addEventListener('click', e => { e.preventDefault(); openGallery(p.galeria); });
-    ver(p, 0, play);
+    const r = p.recorrido, caja = document.getElementById('ixRecorrido');
+    if (caja) caja.innerHTML = r ? `<a class="ix-360${hay ? '' : ' ix-360-solo'}" href="${r.url}"><img src="${r.foto}" alt="" loading="lazy" /><span class="ix-360-txt"><strong>${r.titulo}</strong><span>${r.texto}</span><b class="ix-360-btn">${r.boton}</b></span></a>` : '';
+    if (hay) ver(p, 0, play);
   };
   if (INTERACTIVOS.length > 1) {
     proys.innerHTML = INTERACTIVOS.map(p => `<button class="ix-proy">${p.obra}</button>`).join('');
