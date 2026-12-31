@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FGF Arquitectura | Casas, Dúplex y Dirección de Obra — Alta Gracia, Córdoba</title>
-  <meta name="description" content="Estudio de arquitectura en Alta Gracia. Proyecto, BIM y dirección de obra de casas, dúplex y desarrollos en Córdoba y toda la provincia. 23 años de experiencia. Fernando Ferreyra, arquitecto." />
+  <meta name="description" content="Estudio de arquitectura en Alta Gracia. Proyecto, BIM y dirección de obra de casas, dúplex y desarrollos inmobiliarios en Córdoba y toda la provincia. 23 años de experiencia. Fernando Ferreyra, arquitecto." />
+  <meta name="theme-color" content="#181e22" />
   <meta name="keywords" content="arquitecto Alta Gracia, arquitecto Córdoba, casas Córdoba, dúplex Alta Gracia, dirección de obra Córdoba, proyecto BIM, estudio de arquitectura Córdoba" />
   <link rel="canonical" href="https://fgfarquitectura.com/" />
 
@@ -19,7 +20,7 @@
   <!-- Twitter/X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="FGF Arquitectura | Alta Gracia, Córdoba" />
-  <meta name="twitter:description" content="Casas, dúplex y desarrollos. Proyecto, BIM y dirección de obra en Córdoba." />
+  <meta name="twitter:description" content="Casas, dúplex y desarrollos inmobiliarios. Proyecto, BIM y dirección de obra en Córdoba." />
   <meta name="twitter:image" content="https://fgfarquitectura.com/img/og-preview.jpg" />
 
   <!-- Schema: Negocio local -->
@@ -28,10 +29,10 @@
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "FGF Arquitectura",
-    "description": "Estudio de arquitectura especializado en proyecto, BIM y dirección de obra de casas, dúplex y desarrollos en Córdoba.",
+    "description": "Estudio de arquitectura especializado en proyecto, BIM y dirección de obra de casas, dúplex y desarrollos inmobiliarios en Córdoba.",
     "url": "https://fgfarquitectura.com",
     "telephone": "+5493516113457",
-    "email": "arqfernandoferreyra@gmail.com",
+    "email": "contacto@fgfarquitectura.com",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Alta Gracia",
@@ -60,823 +61,205 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261229c" />
+  <link rel="stylesheet" href="styles.css?v=20261231m" />
 </head>
-<body>
-
-  <!-- NAVEGACIÓN -->
-  <nav id="navbar">
-    <div class="nav-inner">
-      <a href="#inicio" class="logo">FGF<span>arquitectura</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Menú">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#nosotros">Nosotros</a></li>
-        <li><a href="#interactivo">Interactivo</a></li>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#desarrolladores">Desarrollistas</a></li>
-        <li><a href="#contacto" class="btn-nav">Contacto</a></li>
-      </ul>
-    </div>
+<body data-v="inicio">
+  <nav id="navbar" aria-label="Principal">
+    <a href="#inicio" class="logo">FGF<span>arquitectura</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menú</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#obras">Obras</a></li><li><a href="#visualizacion">Visualización 3D</a></li><li><a href="#desarrollistas">Proyectos</a></li><li><a href="#estudio">Estudio</a></li><li><a href="#contacto">Contacto</a></li>
+    </ul>
   </nav>
 
-  <!-- HERO -->
-  <section id="inicio" class="hero">
-    <div class="hero-bg">
-      <video class="hero-video" autoplay muted loop playsinline preload="auto">
-        <source src="video/ia-video-01.mp4" type="video/mp4">
-      </video>
-      <div class="hero-overlay"></div>
-      <div class="hero-grid"></div>
+  <!-- INICIO: cuatro barras -->
+  <section id="inicio" class="v">
+    <div class="franjas">
+    <a class="franja" href="#obras"><img src="img/inicio/proyectos.webp" alt="" /><span class="ft"><b>Obras</b><span class="f1">Las que hicimos y las que estamos construyendo</span><span class="f2">Casas, dúplex, comercio y obra urbana en Alta Gracia, Carlos Paz y Córdoba.</span></span><span class="fa">Abrir</span></a>
+    <a class="franja larga" href="#visualizacion"><img src="img/inicio/recorridos.webp" alt="" /><span class="ft"><b>Visualización 3D interactiva</b><span class="f1">Para desarrollistas, inmobiliarias y constructoras</span><span class="f2">Loteos, edificios y casas que se recorren antes de construirse: interactivo, tipo Street View, 360° y web.</span></span><span class="fa">Abrir</span></a>
+    <a class="franja ya" href="#desarrollistas"><img src="img/inicio/desarrollistas.webp" alt="" fetchpriority="high" /><span class="ft"><b>Proyectos</b><span class="f1">Para desarrollistas, inversores e&nbsp;inmobiliarias</span><span class="f2">7 lotes con escritura en Alta Gracia, para unir y desarrollar. El edificio ya se recorre por dentro.</span></span><span class="fa">Abrir</span></a>
+    <a class="franja marca" href="#estudio"><span class="lg" aria-hidden="true"><svg viewBox="0 0 234 290" fill="currentColor"><path d="M0 0H220V110H200V20H20V270H200V160H220V290H0Z"/><rect x="190" y="118" width="44" height="44"/><text x="108" y="163" text-anchor="middle" font-size="64" font-weight="300" letter-spacing="4">FGF</text></svg><span class="lt">Estudio<i></i>Arquitectura</span></span><span class="ft"><b>Estudio</b><span class="f1">23 años de obra</span><span class="f2">Quién soy, cómo trabajo con BIM y qué obras dirigí.</span></span><span class="fa">Abrir</span></a>
     </div>
-    <div class="hero-content">
-      <p class="hero-eyebrow">Estudio de Arquitectura · Alta Gracia · Toda la Provincia de Córdoba</p>
-      <h1>Casas, dúplex y desarrollos<br /><em>Proyecto, BIM y dirección de obra</em></h1>
-      <p class="hero-sub">El estudio que dibuja tu obra es el que la dirige. 23 años llevando proyectos de la idea a la entrega de llaves, sin sorpresas.</p>
-      <div class="hero-actions">
-        <a href="https://wa.me/5493516113457" target="_blank" rel="noopener" class="btn-primary">Consultá tu proyecto</a>
-        <a href="#proyectos" class="btn-ghost">Ver proyectos</a>
-      </div>
-    </div>
-    <div class="hero-stats">
-      <div class="stat"><span class="stat-num">34</span><span class="stat-label">Proyectos</span></div>
-      <div class="stat-sep"></div>
-      <div class="stat"><span class="stat-num">23</span><span class="stat-label">Años</span></div>
-      <div class="stat-sep"></div>
-      <div class="stat"><span class="stat-num">3.000 m²</span><span class="stat-label">Escala máx.</span></div>
-    </div>
+    <div class="pie"><h1>Estudio de arquitectura en Alta Gracia. Proyecto, BIM y dirección de obra en toda Córdoba.</h1><p><a href="tel:+5493516113457">0351 611-3457</a><a href="mailto:contacto@fgfarquitectura.com">contacto@fgfarquitectura.com</a></p></div>
   </section>
 
-  <!-- PROYECTOS -->
-  <section id="proyectos" class="section">
-    <div class="container">
-      <div class="section-header">
-        <p class="section-tag">Portfolio</p>
-        <h2>Proyectos destacados</h2>
-        <p class="section-desc">Una selección de nuestros trabajos más representativos.</p>
+  <!-- OBRAS -->
+  <section id="obras" class="v" hidden><div class="caja">
+      <h2>Obras</h2>
+      <div class="leng filtros" role="group" aria-label="Filtrar">
+        <button class="filter-btn ya" data-filter="all">Todos</button><button class="filter-btn" data-filter="residencial">Casas</button><button class="filter-btn" data-filter="vivienda-colectiva">Vivienda colectiva</button><button class="filter-btn" data-filter="comercial">Comercial</button><button class="filter-btn" data-filter="institucional">Institucional</button><button class="filter-btn" data-filter="urbano">Urbano</button>
       </div>
-
-      <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all">Todos</button>
-        <button class="filter-btn" data-filter="vivienda-colectiva">Vivienda Colectiva</button>
-        <button class="filter-btn" data-filter="residencial">Residencial</button>
-        <button class="filter-btn" data-filter="comercial">Comercial</button>
-        <button class="filter-btn" data-filter="institucional">Institucional</button>
-        <button class="filter-btn" data-filter="urbano">Urbano</button>
-      </div>
-
       <div class="projects-grid">
-        <article class="project-card featured" data-category="vivienda-colectiva" data-gallery="A498">
-          <div class="project-img">
-            <img src="img/A-498/maqueta-01.jpg" alt="Armenia 498 — Vivienda Colectiva Córdoba" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="A498">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Vivienda Colectiva · En obra</span>
-            <h3>Armenia 498</h3>
-            <p>Hormigón visto y ladrillo · Conjunto modular de 4 dúplex · Proyecto y dirección de obra BIM · Alta Gracia, 2026</p>
-          </div>
-        </article>
-
-        <article class="project-card featured" data-category="comercial" data-gallery="LOMASPADEL">
-          <div class="project-img">
-            <img src="img/lomas-padel/01_esquina.jpg" alt="Complejo Lomas Padel — Canchas de pádel cubiertas · Alta Gracia" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="LOMASPADEL">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Comercial · Anteproyecto · Alta Gracia</span>
-            <h3>Complejo Lomas Padel</h3>
-            <p>Cuatro canchas de pádel cubiertas · Estructura de acero a la vista · Piel de chapa perforada · Proyecto BIM · Alta Gracia, 2026</p>
-          </div>
-        </article>
-
-        <article class="project-card featured" data-category="institucional" data-gallery="IMADEA">
-          <div class="project-img">
-            <img src="img/imadea/render-01.jpg" alt="Templo IMADEA — Iglesia evangélica · Alta Gracia" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:30% 50%;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="IMADEA">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Institucional · Anteproyecto · Barrio La Perla · Alta Gracia</span>
-            <h3>Templo IMADEA</h3>
-            <p>Templo, salas complementarias y casa pastoral · Bloque visto, ladrillo y listones de madera · ≈ 428 m² · Alta Gracia, 2026</p>
-          </div>
-        </article>
-
-        <article class="project-card featured" data-category="urbano" data-gallery="PEAJE">
-          <div class="project-img">
-            <img src="img/peaje/render-01.jpg" alt="Prototipo de peaje automático — Estación de peaje · Córdoba" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="PEAJE">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Urbano · Prototipo · Córdoba</span>
-            <h3>Prototipo de peaje automático</h3>
-            <p>Estación de peaje sin cabinas · Cobro por TAG, lectura de patente, tarjeta y código QR · Animación 3D · Córdoba, 2026</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="residencial" data-gallery="COSTAAZUL">
-          <div class="project-img">
-            <img src="img/costaazul/render-01.jpg" alt="G-154 Vivienda en Ladera — Villa Carlos Paz" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="COSTAAZUL">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Barrio Costa Azul · Villa Carlos Paz</span>
-            <h3>G-154 — Vivienda en Ladera</h3>
-            <p>Volumen en voladizo sobre la ladera · Hormigón, madera y piedra · Piscina y deck · 350 m² · Villa Carlos Paz</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="residencial" data-gallery="OMARBDU">
-          <div class="project-img" style="position:relative;overflow:hidden;">
-            <video autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
-              <source src="video/omarbdu/vizmaker-01.mp4" type="video/mp4">
-            </video>
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="OMARBDU">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Barrio José Muñoz · Villa Carlos Paz</span>
-            <h3>Casa Los Cerros 59</h3>
-            <p>Tres niveles sobre la ladera · Piedra partida, hormigón y madera · Diseño de interiores integral · 360 m² · Villa Carlos Paz, 2017</p>
-          </div>
-        </article>
-
-        <article class="project-card featured" data-category="residencial" data-gallery="G133">
-          <div class="project-img">
-            <img src="img/g133/ext-01.jpg" alt="G-133 Casa en la Montaña — Villa Carlos Paz" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="G133">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Barrio La Cuesta · Villa Carlos Paz</span>
-            <h3>G-133 — Casa en la Montaña</h3>
-            <p>Arquitectura que se ancla al terreno · Lamas verticales, vidrio y hormigón · Piscina lap y patio posterior · 420 m² · Villa Carlos Paz, 2025</p>
-          </div>
-        </article>
-
-        <article class="project-card featured" data-category="vivienda-colectiva" data-gallery="JA036">
-          <div class="project-img">
-            <img src="img/ja036/post-08.jpg" alt="J-036 · 3 Dúplex Nelson Moyano — Alta Gracia" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="JA036">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Vivienda Colectiva · En obra 2025 · Alta Gracia</span>
-            <h3>J-036 — 3 Dúplex Moyano</h3>
-            <p>Tres dúplex que abrazan la pendiente · Terrazas, piscina y deck compartido · 85 m² por unidad · Alta Gracia, 2025</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="residencial" data-gallery="HIRVONNEN">
-          <div class="project-img">
-            <img src="img/hirvonnen/ext-05.jpg" alt="H-2003 — Casa en esquina · Córdoba" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="HIRVONNEN">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Córdoba</span>
-            <h3>H-2003 — Casa en Esquina</h3>
-            <p>Esquina como oportunidad de diseño · Ladrillo a la vista y volúmenes puros · Jardín perimetral · 370 m² · Córdoba</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="residencial" data-gallery="SALDANA">
-          <div class="project-img">
-            <img src="img/saldana/render-01.jpg" alt="Causana — Barrio Causana" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="SALDANA">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Barrio Causana</span>
-            <h3>Causana</h3>
-            <p>Remodelación que transforma y amplía · Piedra partida, ambientes integrados y galería exterior · Piscina · 250 m² · Córdoba, 2026</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="residencial" data-gallery="TOURING">
-          <div class="project-img" style="position:relative;overflow:hidden;">
-            <video autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
-              <source src="video/touring/vizmaker-03.mp4" type="video/mp4">
-            </video>
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="TOURING">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Barrio Touring · Alta Gracia</span>
-            <h3>N-90 — Casa Touring</h3>
-            <p>Piscina, deck y materialidad cálida · Diseño de interiores integral · 330 m² · Barrio Touring · Alta Gracia</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="residencial" data-gallery="FRIZOLO">
-          <div class="project-img">
-            <img src="img/frizolo/ext-04.jpg" alt="R5-486 — Vivienda Unifamiliar · Córdoba" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="FRIZOLO">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Córdoba</span>
-            <h3>R5-486</h3>
-            <p>Volúmenes puros y terrazas escalonadas · Garage integrado y jardín · 250 m² · Córdoba</p>
-          </div>
-        </article>
-
-        <article class="project-card featured" data-category="residencial" data-gallery="FRPADREHIJO">
-          <div class="project-img">
-            <img src="img/fr-padre-hijo/render-01.jpg" alt="F-22 Casa La Cuesta Colorada — La Calera" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="FRPADREHIJO">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Barrio La Cuesta Colorada · La Calera</span>
-            <h3>F-22 — Casa La Cuesta Colorada</h3>
-            <p>Arquitectura que dialoga con el paisaje serrano · Arcadas, balcones y terrazas amplias · 520 m² · La Cuesta Colorada, La Calera</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="residencial" data-gallery="GUILLE">
-          <div class="project-img">
-            <img src="img/guille/render-05.jpg" alt="N-3000 Casa Nazjle — La Bolsa, Córdoba" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="GUILLE">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · La Bolsa · Córdoba</span>
-            <h3>N-3000 — Casa Nazjle</h3>
-            <p>Tres niveles con vistas al entorno serrano · Piedra, vidrio templado y piscina · 300 m² · La Bolsa, Córdoba</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="residencial" data-gallery="LOSAROMAS">
-          <div class="project-img">
-            <img src="img/los-aromas/render-00.jpg" alt="Casa Los Aromas — Valle Escondido, Córdoba" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="LOSAROMAS">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Valle Escondido · Barrio Los Aromas</span>
-            <h3>Casa Los Aromas</h3>
-            <p>Volumetría moderna entre el verde · Ladrillo a la vista y jardín integrado · 150 m² · Valle Escondido, Córdoba</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="residencial" data-gallery="L1336">
-          <div class="project-img">
-            <img src="img/l1336/frente-01.jpg" alt="Casa L-1336 — Vivienda Unifamiliar" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="L1336">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Calle Lepri</span>
-            <h3>Casa L-1336</h3>
-            <p>Ladrillo a la vista y hormigón · Piscina, cochera cubierta y jardín · 170 m² · Córdoba</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="vivienda-colectiva" data-gallery="LAZARO">
-          <div class="project-img">
-            <img src="img/lazaro/post-01.jpg" alt="Housing MM-448 Lázaro" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="LAZARO">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Housing · En obra</span>
-            <h3>Housing MM-448</h3>
-            <p>Once dúplex con identidad propia · Cocheras, piscina y quincho compartido · 120 m² por unidad · Alta Gracia, 2025</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="residencial" data-gallery="CT24">
-          <div class="project-img">
-            <img src="img/ct-24/portada.jpeg" alt="CT-24 — Vivienda · Córdoba" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="CT24">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Barrio Portales del Tala · Alta Gracia</span>
-            <h3>CT-24</h3>
-            <p>Dos plantas con balcón corrido · Revoque blanco, piedra partida y cochera doble · 225 m² · Alta Gracia, 2022</p>
-          </div>
-        </article>
-
-
-        <article class="project-card" data-category="residencial" data-gallery="ESTANZUELA">
-          <div class="project-img">
-            <img src="img/estanzuela/portada.png" alt="Estanzuela — Vivienda · Córdoba" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="ESTANZUELA">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Barrio La Estanzuela · La Calera</span>
-            <h3>Estanzuela</h3>
-            <p>Dos plantas con acento en rojo · Volumetría moderna en lote urbano · 150 m² · La Calera, 2010</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="residencial" data-gallery="F2600">
-          <div class="project-img">
-            <img src="img/f-2600/portada.png" alt="F-2600 — Vivienda · Córdoba" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="F2600">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Barrio San Lorenzo · Ferreyra, Córdoba</span>
-            <h3>F-2600</h3>
-            <p>Vivienda en esquina · Dos plantas con revoque y ladrillo visto · 80 m² · Ferreyra, Córdoba, 2006</p>
-          </div>
-        </article>
-
-
-        <article class="project-card" data-category="residencial" data-gallery="LAARBOLADA">
-          <div class="project-img">
-            <img src="img/la-arbolada/portada.jpg" alt="La Arbolada — Vivienda · Córdoba" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="LAARBOLADA">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Barrio La Arbolada · Malagueño</span>
-            <h3>La Arbolada</h3>
-            <p>Planta baja compacta y elegante · Revoque gris, piedra y cochera doble · Jardín con gramíneas · 250 m² · Malagueño, 2024</p>
-          </div>
-        </article>
-
-
-        <article class="project-card" data-category="comercial" data-gallery="TALLERESTETICO">
-          <div class="project-img">
-            <img src="img/taller-estetico/portada.png" alt="Taller Estético — Local comercial · Córdoba" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="TALLERESTETICO">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Comercial · Barrio San Martín · Villa Carlos Paz</span>
-            <h3>Taller Estético del Automotor</h3>
-            <p>Local para taller estético de autos · Portón, cochera cubierta y acceso independiente · 80 m² · Villa Carlos Paz, 2016</p>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="residencial" data-gallery="Z17">
-          <div class="project-img">
-            <img src="img/z-17/portada.jpg" alt="Z-17 — Vivienda · Córdoba" loading="lazy" style="width:100%;height:100%;object-fit:cover;" />
-            <div class="project-overlay">
-              <a href="#" class="project-link gallery-trigger" data-gallery="Z17">Ver galería →</a>
-            </div>
-          </div>
-          <div class="project-info">
-            <span class="project-cat">Residencial · Barrio La Cuesta Colorada · La Calera</span>
-            <h3>Z-17</h3>
-            <p>Dos plantas sobre la ladera · Revoque texturado, piedra partida y cochera bajo nivel · 396 m² · La Calera, 2008</p>
-          </div>
-        </article>
+        <article class="project-card" data-category="vivienda-colectiva" data-gallery="A498"><button class="tapa gallery-trigger" data-gallery="A498"><img src="img/tapas/A498.webp" alt="Armenia 498 — Vivienda Colectiva Córdoba" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>Armenia 498</h3><span class="project-cat">Vivienda Colectiva · En obra</span><p>Hormigón visto y ladrillo · Conjunto modular de 4 dúplex · Proyecto y dirección de obra BIM · Alta Gracia, 2026</p></div></article>
+        <article class="project-card" data-category="comercial" data-gallery="LOMASPADEL"><button class="tapa gallery-trigger" data-gallery="LOMASPADEL"><img src="img/tapas/LOMASPADEL.webp" alt="Complejo Lomas Padel — Canchas de pádel cubiertas · Alta Gracia" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>Complejo Lomas Padel</h3><span class="project-cat">Comercial · Anteproyecto · Alta Gracia</span><p>Cuatro canchas de pádel cubiertas · Estructura de acero a la vista · Piel de chapa perforada · Proyecto BIM · Alta Gracia, 2026</p></div></article>
+        <article class="project-card" data-category="institucional" data-gallery="IMADEA"><button class="tapa gallery-trigger" data-gallery="IMADEA"><img src="img/tapas/IMADEA.webp" alt="Templo IMADEA — Iglesia evangélica · Alta Gracia" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>Templo IMADEA</h3><span class="project-cat">Institucional · Anteproyecto · Barrio La Perla · Alta Gracia</span><p>Templo, salas complementarias y casa pastoral · Bloque visto, ladrillo y listones de madera · ≈ 428 m² · Alta Gracia, 2026</p></div></article>
+        <article class="project-card" data-category="urbano" data-gallery="PEAJE"><button class="tapa gallery-trigger" data-gallery="PEAJE"><img src="img/tapas/PEAJE.webp" alt="Prototipo de peaje automático — Estación de peaje · Córdoba" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>Prototipo de peaje automático</h3><span class="project-cat">Urbano · Prototipo · Córdoba</span><p>Estación de peaje sin cabinas · Cobro por TAG, lectura de patente, tarjeta y código QR · Animación 3D · Córdoba, 2026</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="COSTAAZUL"><button class="tapa gallery-trigger" data-gallery="COSTAAZUL"><img src="img/tapas/COSTAAZUL.webp" alt="G-154 Vivienda en Ladera — Villa Carlos Paz" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>G-154 — Vivienda en Ladera</h3><span class="project-cat">Residencial · Barrio Costa Azul · Villa Carlos Paz</span><p>Volumen en voladizo sobre la ladera · Hormigón, madera y piedra · Piscina y deck · 350 m² · Villa Carlos Paz</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="OMARBDU"><button class="tapa gallery-trigger" data-gallery="OMARBDU"><img src="img/tapas/OMARBDU.webp" alt="Casa Los Cerros 59" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>Casa Los Cerros 59</h3><span class="project-cat">Residencial · Barrio José Muñoz · Villa Carlos Paz</span><p>Tres niveles sobre la ladera · Piedra partida, hormigón y madera · Diseño de interiores integral · 360 m² · Villa Carlos Paz, 2017</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="G133"><button class="tapa gallery-trigger" data-gallery="G133"><img src="img/tapas/G133.webp" alt="G-133 Casa en la Montaña — Villa Carlos Paz" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>G-133 — Casa en la Montaña</h3><span class="project-cat">Residencial · Barrio La Cuesta · Villa Carlos Paz</span><p>Arquitectura que se ancla al terreno · Lamas verticales, vidrio y hormigón · Piscina lap y patio posterior · 420 m² · Villa Carlos Paz, 2025</p></div></article>
+        <article class="project-card" data-category="vivienda-colectiva" data-gallery="JA036"><button class="tapa gallery-trigger" data-gallery="JA036"><img src="img/tapas/JA036.webp" alt="J-036 · 3 Dúplex Nelson Moyano — Alta Gracia" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>J-036 — 3 Dúplex Moyano</h3><span class="project-cat">Vivienda Colectiva · En obra 2025 · Alta Gracia</span><p>Tres dúplex que abrazan la pendiente · Terrazas, piscina y deck compartido · 85 m² por unidad · Alta Gracia, 2025</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="HIRVONNEN"><button class="tapa gallery-trigger" data-gallery="HIRVONNEN"><img src="img/tapas/HIRVONNEN.webp" alt="H-2003 — Casa en esquina · Córdoba" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>H-2003 — Casa en Esquina</h3><span class="project-cat">Residencial · Córdoba</span><p>Esquina como oportunidad de diseño · Ladrillo a la vista y volúmenes puros · Jardín perimetral · 370 m² · Córdoba</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="SALDANA"><button class="tapa gallery-trigger" data-gallery="SALDANA"><img src="img/tapas/SALDANA.webp" alt="Causana — Barrio Causana" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>Causana</h3><span class="project-cat">Residencial · Barrio Causana</span><p>Remodelación que transforma y amplía · Piedra partida, ambientes integrados y galería exterior · Piscina · 250 m² · Córdoba, 2026</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="TOURING"><button class="tapa gallery-trigger" data-gallery="TOURING"><img src="img/tapas/TOURING.webp" alt="N-90 — Casa Touring" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>N-90 — Casa Touring</h3><span class="project-cat">Residencial · Barrio Touring · Alta Gracia</span><p>Piscina, deck y materialidad cálida · Diseño de interiores integral · 330 m² · Barrio Touring · Alta Gracia</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="FRIZOLO"><button class="tapa gallery-trigger" data-gallery="FRIZOLO"><img src="img/tapas/FRIZOLO.webp" alt="R5-486 — Vivienda Unifamiliar · Córdoba" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>R5-486</h3><span class="project-cat">Residencial · Córdoba</span><p>Volúmenes puros y terrazas escalonadas · Garage integrado y jardín · 250 m² · Córdoba</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="FRPADREHIJO"><button class="tapa gallery-trigger" data-gallery="FRPADREHIJO"><img src="img/tapas/FRPADREHIJO.webp" alt="F-22 Casa La Cuesta Colorada — La Calera" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>F-22 — Casa La Cuesta Colorada</h3><span class="project-cat">Residencial · Barrio La Cuesta Colorada · La Calera</span><p>Arquitectura que dialoga con el paisaje serrano · Arcadas, balcones y terrazas amplias · 520 m² · La Cuesta Colorada, La Calera</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="GUILLE"><button class="tapa gallery-trigger" data-gallery="GUILLE"><img src="img/tapas/GUILLE.webp" alt="N-3000 Casa Nazjle — La Bolsa, Córdoba" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>N-3000 — Casa Nazjle</h3><span class="project-cat">Residencial · La Bolsa · Córdoba</span><p>Tres niveles con vistas al entorno serrano · Piedra, vidrio templado y piscina · 300 m² · La Bolsa, Córdoba</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="LOSAROMAS"><button class="tapa gallery-trigger" data-gallery="LOSAROMAS"><img src="img/tapas/LOSAROMAS.webp" alt="Casa Los Aromas — Valle Escondido, Córdoba" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>Casa Los Aromas</h3><span class="project-cat">Residencial · Valle Escondido · Barrio Los Aromas</span><p>Volumetría moderna entre el verde · Ladrillo a la vista y jardín integrado · 150 m² · Valle Escondido, Córdoba</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="L1336"><button class="tapa gallery-trigger" data-gallery="L1336"><img src="img/tapas/L1336.webp" alt="Casa L-1336 — Vivienda Unifamiliar" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>Casa L-1336</h3><span class="project-cat">Residencial · Calle Lepri</span><p>Ladrillo a la vista y hormigón · Piscina, cochera cubierta y jardín · 170 m² · Córdoba</p></div></article>
+        <article class="project-card" data-category="vivienda-colectiva" data-gallery="LAZARO"><button class="tapa gallery-trigger" data-gallery="LAZARO"><img src="img/tapas/LAZARO.webp" alt="Housing MM-448 Lázaro" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>Housing MM-448</h3><span class="project-cat">Housing · En obra</span><p>Once dúplex con identidad propia · Cocheras, piscina y quincho compartido · 120 m² por unidad · Alta Gracia, 2025</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="CT24"><button class="tapa gallery-trigger" data-gallery="CT24"><img src="img/tapas/CT24.webp" alt="CT-24 — Vivienda · Córdoba" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>CT-24</h3><span class="project-cat">Residencial · Barrio Portales del Tala · Alta Gracia</span><p>Dos plantas con balcón corrido · Revoque blanco, piedra partida y cochera doble · 225 m² · Alta Gracia, 2022</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="ESTANZUELA"><button class="tapa gallery-trigger" data-gallery="ESTANZUELA"><img src="img/tapas/ESTANZUELA.webp" alt="Estanzuela — Vivienda · Córdoba" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>Estanzuela</h3><span class="project-cat">Residencial · Barrio La Estanzuela · La Calera</span><p>Dos plantas con acento en rojo · Volumetría moderna en lote urbano · 150 m² · La Calera, 2010</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="F2600"><button class="tapa gallery-trigger" data-gallery="F2600"><img src="img/tapas/F2600.webp" alt="F-2600 — Vivienda · Córdoba" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>F-2600</h3><span class="project-cat">Residencial · Barrio San Lorenzo · Ferreyra, Córdoba</span><p>Vivienda en esquina · Dos plantas con revoque y ladrillo visto · 80 m² · Ferreyra, Córdoba, 2006</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="LAARBOLADA"><button class="tapa gallery-trigger" data-gallery="LAARBOLADA"><img src="img/tapas/LAARBOLADA.webp" alt="La Arbolada — Vivienda · Córdoba" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>La Arbolada</h3><span class="project-cat">Residencial · Barrio La Arbolada · Malagueño</span><p>Planta baja compacta y elegante · Revoque gris, piedra y cochera doble · Jardín con gramíneas · 250 m² · Malagueño, 2024</p></div></article>
+        <article class="project-card" data-category="comercial" data-gallery="TALLERESTETICO"><button class="tapa gallery-trigger" data-gallery="TALLERESTETICO"><img src="img/tapas/TALLERESTETICO.webp" alt="Taller Estético — Local comercial · Córdoba" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>Taller Estético del Automotor</h3><span class="project-cat">Comercial · Barrio San Martín · Villa Carlos Paz</span><p>Local para taller estético de autos · Portón, cochera cubierta y acceso independiente · 80 m² · Villa Carlos Paz, 2016</p></div></article>
+        <article class="project-card" data-category="residencial" data-gallery="Z17"><button class="tapa gallery-trigger" data-gallery="Z17"><img src="img/tapas/Z17.webp" alt="Z-17 — Vivienda · Córdoba" loading="lazy" width="640" height="440" /></button>
+          <div class="project-info"><h3>Z-17</h3><span class="project-cat">Residencial · Barrio La Cuesta Colorada · La Calera</span><p>Dos plantas sobre la ladera · Revoque texturado, piedra partida y cochera bajo nivel · 396 m² · La Calera, 2008</p></div></article>
       </div>
-    </div>
-  </section>
+  </div></section>
 
-  <!-- VIDEO SHOWCASE -->
-  <section class="video-showcase">
-    <video class="showcase-video" autoplay muted loop playsinline preload="auto">
-      <source src="video/ia-video-02.mp4" type="video/mp4">
-    </video>
-    <div class="showcase-overlay">
-      <p class="showcase-label">Visualización arquitectónica · IA</p>
-    </div>
-  </section>
+  <!-- VISUALIZACIÓN 3D -->
+  <section id="visualizacion" class="v" hidden><div class="caja">
+      <h2>Visualización 3D interactiva</h2>
+      <p class="guia">Tu proyecto se recorre antes de construirlo. Lo modelamos, lo ambientamos y te lo entregamos listo para mostrar y vender.</p>
+      <h3 class="sub">A quién le sirve</h3>
+      <div class="tres quien">
+        <div><h3>Desarrollistas</h3><p>Particulares o empresas con un loteo, un edificio o un conjunto. Para presentarlo a inversores y vender desde el pozo.</p></div>
+        <div><h3>Inmobiliarias</h3><p>El cliente visita una unidad que todavía no existe, desde su casa, con un enlace por WhatsApp.</p></div>
+        <div><h3>Constructoras</h3><p>El comprador elige pisos, colores y muebles en la pantalla. La obra arranca con todo decidido.</p></div>
+      </div>
+      <h3 class="sub">Cómo lo podemos mostrar</h3>
+      <div class="modos">
+        <div><img src="img/inicio/v1.webp" alt="Programa interactivo con el panel para cambiar muebles y colores" loading="lazy" width="960" height="600" /><h3>Interactivo</h3><p>Un programa para la oficina de ventas. Se camina libre con teclado, mando de juegos o pantalla táctil, y se cambian la hora, las luces, los colores y los muebles.</p></div>
+        <div><a href="casonas/#ta"><img src="img/inicio/v2.webp" alt="Recorrido con flechas en el piso, por la terraza" loading="lazy" width="960" height="600" /></a><h3>Tipo Street View</h3><p>Se avanza con flechas en el piso, como en los mapas de la calle. Abre en cualquier teléfono o computadora, sin instalar nada.</p></div>
+        <div><a href="casonas/#td"><img src="img/inicio/v3.webp" alt="Vista completa en 360 grados desde la pileta" loading="lazy" width="960" height="600" /></a><h3>Vistas 360°</h3><p>Los puntos clave del proyecto, para mirar alrededor con el dedo. Es la opción más simple y rápida para un aviso.</p></div>
+        <div><a href="casonas/"><img src="img/inicio/v4.webp" alt="Página web del proyecto en computadora y teléfono" loading="lazy" width="960" height="600" /></a><h3>Web del proyecto</h3><p>Página propia con el recorrido, las plantas, las unidades y las imágenes. Con un código QR se abre desde el cartel de obra o un folleto.</p></div>
+      </div>
+      <h3 class="sub">Entrá a dos que ya hicimos</h3>
+      <div class="dos-obras">
+        <a class="obra" href="casonas/"><img src="img/inicio/casonas.webp" alt="Casonas de Lomas" width="1600" height="1000" loading="lazy" /><span><b>Casonas de Lomas</b>24 departamentos en Alta Gracia. La calle, la cochera, la terraza y tres unidades.<i>Recorrer</i></span></a>
+        <a class="obra" href="armenia-498/"><img src="img/inicio/armenia.webp" alt="Armenia 498" width="1600" height="1000" loading="lazy" /><span><b>Armenia 498</b>Cuatro dúplex en Alta Gracia, ambiente por ambiente, de día y de noche.<i>Recorrer</i></span></a>
+      </div>
+      <div class="pedir"><p>Contanos qué estás por construir o vender y te decimos qué opción te conviene.</p><a class="fuerte" href="#contacto" data-servicio="Visualización 3D interactiva">Quiero mostrar mi proyecto</a></div>
+  </div></section>
 
-  <!-- NOSOTROS -->
-  <section id="nosotros" class="section section-alt">
-    <div class="container about-grid">
-      <div class="about-visual">
-        <div class="about-img-main">
-          <img src="img/fernando-perfil.jpg" alt="Fernando Ferreyra — Arquitecto FGF arquitectura" style="width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:2px;" />
+  <!-- DESARROLLISTAS -->
+  <section id="desarrollistas" class="v" hidden><div class="caja">
+      <h2 class="cabeza">Proyectos</h2><p class="guia baja">Para desarrollistas, inversores e&nbsp;inmobiliarias.</p>
+      <div class="leng" role="tablist"><button role="tab" data-p="d-casonas" class="ya" aria-selected="true">Casonas de Lomas</button><button role="tab" data-p="d-metodo" aria-selected="false">Cómo trabajamos</button><button role="tab" data-p="d-obras" aria-selected="false">Obras en altura</button><button role="tab" data-p="d-loteos" aria-selected="false">Loteos</button></div>
+      <div class="panel" id="d-casonas">
+        <div class="venta">
+          <a class="gran" href="casonas/"><img src="img/inicio/casonas.webp" alt="Casonas de Lomas, vista desde la esquina" width="1600" height="1000" /></a>
+          <div>
+            <h2>7 lotes en Alta Gracia para desarrollar</h2>
+            <p class="guia">Tierra, proyecto y factibilidad en un mismo lugar.</p>
+            <p>Los siete lotes tienen escritura inscripta y matrícula propia. Están en orden y listos para unir en un solo terreno, con el proyecto dibujado y la factibilidad estudiada.</p>
+            <p>Casonas de Lomas es un anteproyecto completo de 24 departamentos en esquina, con cochera bajo una loma verde y terraza con pileta. Está abierto a asociarse o a vender el proyecto.</p>
+            <dl class="datos"><div class="todo"><dt>Ubicación</dt><dd>Zona norte de Alta Gracia</dd></div><div><dt>Terreno</dt><dd>5.600 m²</dd></div><div><dt>Departamentos</dt><dd>24</dd></div><div><dt>Cubiertos</dt><dd>4.285 m²</dd></div><div><dt>Cocheras</dt><dd>24</dd></div></dl>
+            <p class="acc"><a class="fuerte" href="casonas/#recorrer">Recorrer el edificio</a><a class="suave" href="casonas/Brochure-Casonas-de-Lomas.pdf" target="_blank" rel="noopener">Ver el brochure</a></p>
+            <div class="dire"><a class="tel" href="tel:+5493516113457">0351 611-3457</a><a href="mailto:contacto@fgfarquitectura.com?subject=Casonas%20de%20Lomas">contacto@fgfarquitectura.com</a></div>
+          </div>
         </div>
-        <div class="about-img-accent">
-          <img src="img/fernando-perfil-acento.jpg" alt="Fernando Ferreyra — Arquitecto FGF arquitectura" style="width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:2px;" />
+        <div class="tira"><a href="casonas/#td"><img src="img/inicio/c1.webp" alt="" loading="lazy" /><span>La pileta</span></a><a href="casonas/#tg"><img src="img/inicio/c2.webp" alt="" loading="lazy" /><span>El quincho</span></a><a href="casonas/#b3"><img src="img/inicio/c3.webp" alt="" loading="lazy" /><span>Un departamento</span></a><a href="casonas/#k4"><img src="img/inicio/c4.webp" alt="" loading="lazy" /><span>La cochera</span></a></div>
+        <p class="nota">Superficies del anteproyecto de diciembre de 2026, sujetas a ajuste. Índices verificados por el estudio sobre las ordenanzas 8547 y 8548 de Alta Gracia. No constituye una oferta de venta.</p>
+      </div>
+      <div class="panel" id="d-metodo" hidden>
+        <h2>La obra se construye como se proyectó</h2>
+        <p class="guia">El que documenta en BIM es el mismo que está en la obra. 23 años dirigiendo.</p>
+        <div class="dos">
+          <div><h3>El que proyecta también dirige</h3><p>Lo difícil no es dibujar un edificio, es construirlo en tiempo y en costo, sin improvisar. Después de más de dos décadas como jefe de obra sé dónde se va la plata, dónde se atrasa una obra y cómo evitarlo.</p></div>
+          <ul class="lista"><li><b>Modelo BIM 2D a 5D.</b> Del plano al cómputo y la planificación, con documentación coordinada.</li><li><b>Cómputos y presupuesto reales.</b> Sabés cuánto sale antes de empezar.</li><li><b>Dirección y control de obra.</b> Certificación, avance, costos y trato técnico con el contratista.</li><li><b>Coordinación de interferencias.</b> Los choques entre arquitectura, estructura e instalaciones se resuelven antes de la obra.</li></ul>
         </div>
-        <div class="about-badge">
-          <span class="badge-num">23</span>
-          <span class="badge-text">años de<br/>trayectoria</span>
+        <p class="fin"><a class="fuerte" href="#contacto">Contame qué querés construir</a></p>
+      </div>
+      <div class="panel" id="d-obras" hidden>
+        <h2>Obras en altura y vivienda colectiva</h2>
+        <p class="guia">Más de 3.000 m² en altura construidos desde el pozo.</p>
+        <div class="cinco">
+          <button class="gallery-trigger" data-gallery="ERCILIA1"><img src="img/tapas/ERCILIA1.webp" alt="Edificio Ercilia I — Alta Córdoba" loading="lazy" /><span><b>Ercilia I</b>Bedoya 120 · Alta Córdoba · 7 pisos · 2003<small>Jefe de obra · Lovo y Asociados</small></span></button>
+          <button class="gallery-trigger" data-gallery="ERCILIA2"><img src="img/tapas/ERCILIA2.webp" alt="Edificio Ercilia II — Alta Córdoba" loading="lazy" /><span><b>Ercilia II</b>Bedoya 118 · Alta Córdoba · PB + 6 pisos + terraza · 2007<small>Jefe de obra · Lovo y Asociados</small></span></button>
+          <button class="gallery-trigger" data-gallery="IRIS2"><img src="img/tapas/IRIS2.webp" alt="Edificio Iris II — Centro Córdoba" loading="lazy" /><span><b>Iris II</b>Corrientes 430 · Centro · PB + 7 pisos + terraza · 2006<small>Jefe de obra · Lovo y Asociados</small></span></button>
+          <button class="gallery-trigger" data-gallery="LAZARO"><img src="img/tapas/LAZARO2.webp" alt="Housing MM-448" loading="lazy" /><span><b>Housing MM-448</b>11 dúplex · Cocheras, piscina y quincho · Alta Gracia · 2025<small>Proyecto y dirección de obra</small></span></button>
+          <button class="gallery-trigger" data-gallery="A498"><img src="img/inicio/armenia.webp" alt="Armenia 498" loading="lazy" /><span><b>Armenia 498</b>4 dúplex · Alta Gracia · 2026<small>Proyecto y dirección de obra BIM</small></span></button>
         </div>
       </div>
-      <div class="about-text">
-        <p class="section-tag">Nosotros</p>
-        <h2>23 años construyendo con precisión</h2>
-        <p>Soy Fernando Ferreyra, arquitecto con 23 años de experiencia en dirección y ejecución de obras. Trabajo de forma independiente —desde la obra misma o en reuniones en coworkings de Córdoba— para mantener una atención directa y sin intermediarios en cada proyecto.</p>
-        <p>Con base en Alta Gracia, proyectamos y dirigimos obra en Córdoba capital, el Valle de Paravachasca y toda la provincia. Atendemos reuniones presenciales y en espacios de coworking según la zona del proyecto.</p>
-        <p>Me especializo en proyectos de gran escala: edificios de hasta 3.000 m², viviendas en barrios privados, obras civiles y vivienda colectiva. Cada obra la gestiono con metodología BIM integral (2D, 3D, 4D y 5D), lo que permite controlar diseño, cronograma y costos en tiempo real.</p>
-        <ul class="values-list">
-          <li><span class="val-icon">◆</span>Trato directo con el profesional a cargo</li>
-          <li><span class="val-icon">◆</span>Gestión BIM 2D · 3D · 4D · 5D</li>
-          <li><span class="val-icon">◆</span>Experiencia en obras de gran escala</li>
-          <li><span class="val-icon">◆</span>Manejo de cuadrillas y dirección de obra</li>
-          <li><span class="val-icon">◆</span><span>Certificación CYPECAD 2026 — CYPE Latinoamérica · <a href="img/certificados/cypecad-2026.jpg" target="_blank" rel="noopener" style="text-decoration:underline;">ver certificado</a></span></li>
-        </ul>
-        <a href="img/certificados/cypecad-2026.jpg" target="_blank" rel="noopener" title="Ver certificado CYPECAD 2026" style="display:inline-block;margin:0 0 2rem 1.6rem;">
-          <img src="img/certificados/cypecad-2026-mini.jpg" alt="Certificado de Capacitación y Certificación en CYPECAD 2026 — CYPE Latinoamérica" loading="lazy" style="width:200px;height:auto;display:block;border:1px solid rgba(0,0,0,.12);box-shadow:0 4px 14px rgba(0,0,0,.08);border-radius:2px;" />
-        </a>
-        <a href="#contacto" class="btn-primary">Hablemos de tu proyecto</a>
-      </div>
-    </div>
-
-    <!-- BIM TOOLS -->
-    <div class="container">
-      <div class="section-header" style="margin-top:80px;">
-        <p class="section-tag">Tecnología BIM</p>
-        <h2>Gestión integral del proyecto</h2>
-        <p class="section-desc">Trabajo con metodología BIM en todas sus dimensiones, desde el diseño hasta el control de costos y cronograma.</p>
-      </div>
-      <div class="bim-grid">
-        <div class="bim-card">
-          <div class="bim-dim">2D</div>
-          <h4>Documentación técnica</h4>
-          <p>Planos, detalles constructivos y documentación legal completa.</p>
-          <span class="bim-tool">Revit</span>
-        </div>
-        <div class="bim-card">
-          <div class="bim-dim">3D</div>
-          <h4>Modelado y visualización</h4>
-          <p>Modelo tridimensional preciso para detectar interferencias y presentar el proyecto.</p>
-          <span class="bim-tool">Revit · Navisworks</span>
-        </div>
-        <div class="bim-card">
-          <div class="bim-dim">4D</div>
-          <h4>Planificación temporal</h4>
-          <p>Cronograma de obra integrado al modelo: visualización del avance etapa por etapa.</p>
-          <span class="bim-tool">Navisworks</span>
-        </div>
-        <div class="bim-card">
-          <div class="bim-dim">5D</div>
-          <h4>Control de costos</h4>
-          <p>Presupuesto vinculado al modelo. Mediciones automáticas y seguimiento en tiempo real.</p>
-          <span class="bim-tool">Arquímedes · CYPECAD</span>
+      <div class="panel" id="d-loteos" hidden>
+        <div class="venta">
+          <button class="gran gallery-trigger" data-gallery="GERMANBANDUCCI"><img src="img/tapas/GERMANBANDUCCI.webp" alt="Lomas de la Estancia" loading="lazy" width="1000" height="700" /><i>Ver imágenes</i></button>
+          <div><h2>Lomas de la Estancia</h2><p class="guia">Un loteo privado de más de 50 manzanas en Alta Gracia, pensado desde el primer trazo.</p>
+          <p>Intervinimos en la identidad y el nombre del barrio, las imágenes del masterplan, el reglamento interno y la propuesta de reutilizar una casona histórica como restaurante.</p>
+          <p>Miramos el proyecto como inversión, no solo como obra.</p><p class="acc"><a class="fuerte" href="#contacto">Hablemos de tu loteo</a></p></div>
         </div>
       </div>
-    </div>
+  </div></section>
 
-    <!-- DOCUMENTACIÓN BIM -->
-    <div class="container bim-docs-wrap">
-      <p class="bim-docs-label">Ejemplo de documentación generada — Proyecto Armenia 498</p>
-      <div class="bim-docs-grid bim-docs-4">
-        <div class="bim-doc-item gallery-trigger" data-gallery="BIM" data-index="0">
-          <img src="img/bim/plano-inst-109-p1.png" alt="INST-109 Axonométrica Red de Agua" />
-          <div class="bim-doc-overlay">
-            <span>Armenia 498 · INST-109 · Axonométrica Red de Agua</span>
-          </div>
-        </div>
-        <div class="bim-doc-item gallery-trigger" data-gallery="BIM" data-index="1">
-          <img src="img/bim/plano-inst-106-p1.png" alt="INST-106 Detalles Instalaciones" />
-          <div class="bim-doc-overlay">
-            <span>Armenia 498 · INST-106 · Detalles Instalaciones</span>
-          </div>
-        </div>
-        <div class="bim-doc-item gallery-trigger" data-gallery="BIM" data-index="2">
-          <img src="img/lazaro/plano-cortes.jpg" alt="MM-448 Cortes A-A y B-B" />
-          <div class="bim-doc-overlay">
-            <span>MM-448 · Corte A-A y B-B · 1:100</span>
-          </div>
-        </div>
-        <div class="bim-doc-item gallery-trigger" data-gallery="BIM" data-index="3">
-          <img src="img/lazaro/plano-plantas.jpg" alt="MM-448 Plantas" />
-          <div class="bim-doc-overlay">
-            <span>MM-448 · Plantas Nivel 1, 2, 3 y Techos</span>
-          </div>
+  <!-- ESTUDIO -->
+  <section id="estudio" class="v" hidden><div class="caja">
+      <div class="leng" role="tablist"><button role="tab" data-p="e-quien" class="ya" aria-selected="true">Quién soy</button><button role="tab" data-p="e-servicios" aria-selected="false">Servicios</button><button role="tab" data-p="e-bim" aria-selected="false">BIM</button><button role="tab" data-p="e-proceso" aria-selected="false">Cómo es el proceso</button></div>
+      <div class="panel" id="e-quien">
+        <div class="venta">
+          <div class="gran quieta"><img src="img/inicio/estudio.webp" alt="Fernando Ferreyra, arquitecto" width="1000" height="685" /></div>
+          <div><h2>23 años construyendo con precisión</h2>
+          <p>Soy Fernando Ferreyra, arquitecto, con 23 años en dirección y ejecución de obras. Trabajo de forma independiente para mantener un trato directo, sin intermediarios.</p>
+          <p>Con base en Alta Gracia, proyectamos y dirigimos en Córdoba capital, el Valle de Paravachasca y toda la provincia. Edificios de hasta 3.000 m², casas en barrios privados, obras civiles y vivienda colectiva.</p>
+          <p><a class="cert" href="img/certificados/cypecad-2026.jpg" target="_blank" rel="noopener"><img src="img/certificados/cypecad-2026-mini.jpg" alt="" loading="lazy" /><span><b>Certificación CYPECAD 2026</b>CYPE Latinoamérica</span></a></p></div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- RECORRIDO INTERACTIVO (Unreal Engine 5) -->
-  <section id="interactivo" class="section section-dark">
-    <div class="container">
-      <div class="section-header light">
-        <p class="section-tag">Recorrido interactivo · Unreal Engine 5</p>
-        <h2>Tu casa, antes de construirla, como un videojuego</h2>
-        <p class="section-desc">Del modelo BIM pasamos a un recorrido hecho con el motor de los videojuegos. Acá lo caminás en 360°; en el estudio, además, cambiás materiales y muebles en vivo.</p>
-      </div>
-
-      <div class="ix-player">
-        <div class="ix-proys" id="ixProys"></div>
-        <div class="ix-tabs" id="ixTabs" role="tablist"></div>
-        <video id="ixVideo" class="ix-video" controls playsinline preload="metadata"></video>
-        <div id="ixRecorrido"></div>
-        <p class="ix-cap" id="ixCap"></p>
-      </div>
-
-      <div class="ix-grid">
-        <div class="ix-card">
-          <span class="ix-num">01</span>
-          <h4>Diseñar con luz y materia reales</h4>
-          <p>Durante el diseño probamos volúmenes, aberturas y terminaciones con el sol y el clima en tiempo real. Las decisiones se ven antes de dibujarlas en detalle.</p>
-        </div>
-        <div class="ix-card">
-          <span class="ix-num">02</span>
-          <h4>El cliente elige en vivo</h4>
-          <p>Pisos, revestimientos, muebles de cocina, placares y puertas cambian con un clic, en el mismo ambiente. Se decide en la pantalla, no en la obra.</p>
-        </div>
-        <div class="ix-card">
-          <span class="ix-num">03</span>
-          <h4>Entender el espacio como en un juego</h4>
-          <p>Recorrido en primera persona, a la altura de los ojos, o en tercera persona con un personaje a escala. Con un botón se salta a cada ambiente o se ve la planta en 3D sin techo.</p>
-        </div>
-        <div class="ix-card">
-          <span class="ix-num">04</span>
-          <h4>Para vender y para obra</h4>
-          <p>Fichas con superficies de cada unidad, galería de renders y vista del conjunto. El recorrido se entrega para usarlo en una computadora, ideal para desarrollistas.</p>
-        </div>
-      </div>
-
-      <ul class="ix-chips">
-        <li>Primera y tercera persona</li><li>Cambio de materiales y mobiliario</li><li>Sol y clima en tiempo real</li>
-        <li>Planta 3D sin techo</li><li>Fichas por unidad</li><li>Hecho con Unreal Engine 5</li>
-      </ul>
-      <div style="text-align:center;margin-top:40px;"><a href="#contacto" class="btn-primary ix-btn">Quiero un recorrido de mi proyecto</a></div>
-    </div>
-  </section>
-
-  <!-- SERVICIOS -->
-  <section id="servicios" class="section">
-    <div class="container">
-      <div class="section-header">
-        <p class="section-tag">Servicios</p>
-        <h2>¿En qué podemos ayudarte?</h2>
-        <p class="section-desc">Acompañamos cada proyecto desde el concepto hasta la entrega final.</p>
-      </div>
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="8" width="28" height="24" rx="1" stroke="currentColor" stroke-width="1.5"/><line x1="6" y1="16" x2="34" y2="16" stroke="currentColor" stroke-width="1.5"/><line x1="20" y1="8" x2="20" y2="32" stroke="currentColor" stroke-width="1.5"/></svg>
-          </div>
-          <h3>Arquitectura Residencial</h3>
-          <p>Diseño de viviendas unifamiliares, multifamiliares y condominios que reflejan la personalidad y el estilo de vida de sus habitantes.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 40 40" fill="none"><path d="M8 32V14l12-8 12 8v18H8z" stroke="currentColor" stroke-width="1.5"/><rect x="16" y="22" width="8" height="10" stroke="currentColor" stroke-width="1.5"/></svg>
-          </div>
-          <h3>Arquitectura Comercial</h3>
-          <p>Oficinas, locales, hoteles y edificios corporativos diseñados para potenciar la productividad y la imagen de marca.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1.5"/><line x1="20" y1="8" x2="20" y2="32" stroke="currentColor" stroke-width="1.5"/><line x1="8" y1="20" x2="32" y2="20" stroke="currentColor" stroke-width="1.5"/></svg>
-          </div>
-          <h3>Diseño Urbano</h3>
-          <p>Intervenciones en el espacio público, master plans y planificación urbana orientados a comunidades más habitables y sostenibles.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 40 40" fill="none"><rect x="8" y="12" width="24" height="20" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M14 12V8h12v4" stroke="currentColor" stroke-width="1.5"/><line x1="14" y1="20" x2="26" y2="20" stroke="currentColor" stroke-width="1.5"/><line x1="14" y1="26" x2="22" y2="26" stroke="currentColor" stroke-width="1.5"/></svg>
-          </div>
-          <h3>Diseño de Interiores</h3>
-          <p>Interiorismo integral: materialidades, iluminación, mobiliario y arte para crear atmósferas únicas y funcionales.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 40 40" fill="none"><path d="M10 30L20 10l10 20H10z" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="18" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
-          </div>
-          <h3>Dirección de Obra</h3>
-          <p>Supervisión técnica y gestión de obra para garantizar que cada proyecto se ejecute según planos, tiempos y presupuesto acordados.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">
-            <svg viewBox="0 0 40 40" fill="none"><rect x="8" y="8" width="24" height="24" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M14 20l4 4 8-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-          </div>
-          <h3>Consultoría & Asesoría</h3>
-          <p>Asesoramiento técnico, evaluación de factibilidad, consultoría en certificaciones sostenibles y revisión de proyectos.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROCESO -->
-  <section class="section section-dark">
-    <div class="container">
-      <div class="section-header light">
-        <p class="section-tag">Metodología</p>
-        <h2>Nuestro proceso de trabajo</h2>
-      </div>
-      <div class="process-steps">
-        <div class="step">
-          <div class="step-num">01</div>
-          <h4>Escucha</h4>
-          <p>Entendemos tus necesidades, presupuesto y visión antes de trazar una sola línea.</p>
-        </div>
-        <div class="step-arrow">→</div>
-        <div class="step">
-          <div class="step-num">02</div>
-          <h4>Concepto</h4>
-          <p>Desarrollamos la idea fuerza del proyecto con bocetos, referencias y propuestas volumétricas.</p>
-        </div>
-        <div class="step-arrow">→</div>
-        <div class="step">
-          <div class="step-num">03</div>
-          <h4>Diseño</h4>
-          <p>Producimos planos, renders 3D y documentación técnica completa para aprobar y construir.</p>
-        </div>
-        <div class="step-arrow">→</div>
-        <div class="step">
-          <div class="step-num">04</div>
-          <h4>Ejecución</h4>
-          <p>Acompañamos la obra garantizando calidad, tiempos y el resultado soñado desde el inicio.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DESARROLLADORES -->
-  <section id="desarrolladores" class="section section-dark">
-    <div class="container">
-      <div class="section-header light">
-        <p class="section-tag">Para desarrollistas e inversores</p>
-        <h2>La obra se construye<br/>como se proyectó</h2>
-        <p class="section-desc" style="color:#AAAAAA;">No te vendemos un render lindo. Te damos la certeza de que la obra se construye como se proyectó, sin sorpresas en el pozo. 23 años dirigiendo obra: el mismo que documenta en BIM es el que está en la obra.</p>
-      </div>
-
-      <div class="dev-grid">
-        <div class="dev-block">
-          <div class="dev-num">01</div>
-          <h3>El que proyecta también dirige la obra.</h3>
-          <p>Cualquiera dibuja un edificio. Lo difícil es que se construya en tiempo, en costo y sin improvisaciones. Después de más de dos décadas como jefe de obra, conozco el problema desde el pozo hacia arriba: sé dónde se va la plata, dónde se atrasa una obra y cómo evitarlo. Esa experiencia es la que protege tu inversión.</p>
-        </div>
-        <div class="dev-block">
-          <div class="dev-num">02</div>
-          <h3>Documentación BIM completa + dirección de obra.</h3>
-          <ul class="dev-list">
-            <li><strong>Modelo BIM 2D a 5D:</strong> del plano al cómputo y la planificación. Documentación coordinada que evita el "esto no entra" en obra.</li>
-            <li><strong>Cómputos y presupuesto reales:</strong> sabés cuánto sale antes de empezar, no estimaciones que después no cierran.</li>
-            <li><strong>Dirección y control de obra:</strong> certificación, control de avance y de costos, interlocución técnica con el contratista.</li>
-            <li><strong>Coordinación de interferencias:</strong> detección de conflictos entre arquitectura, estructura e instalaciones antes de que sean un problema caro.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="dev-projects">
-        <p class="section-tag" style="margin-bottom:32px;">Proyectos de vivienda colectiva</p>
-        <div class="dev-proj-grid">
-          <div class="dev-proj-card">
-            <div class="dev-proj-img">
-              <img src="img/A-498/render-03.jpg" alt="Complejo Armenia 498" loading="lazy" />
-            </div>
-            <div class="dev-proj-info">
-              <h4>Complejo Armenia 498</h4>
-              <p>4 dúplex · Proyecto, modelado y documentación BIM completa · Alta Gracia, 2026</p>
-            </div>
-          </div>
-          <div class="dev-proj-card">
-            <div class="dev-proj-img">
-              <img src="img/lazaro/post-01.jpg" alt="Housing MM-448" loading="lazy" />
-            </div>
-            <div class="dev-proj-info">
-              <h4>Housing MM-448</h4>
-              <p>11 dúplex · Cocheras, piscina y quincho compartido · 120 m² por unidad · Alta Gracia, 2025</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- LOTEOS Y DESARROLLOS URBANOS -->
-      <div class="dev-loteos">
-        <p class="section-tag" style="margin-bottom:32px;">Loteos y desarrollos urbanos</p>
-
-        <div class="loteo-block">
-          <div class="loteo-content">
-            <h4 style="margin-top:16px; margin-bottom:12px; color:#AAAAAA; font-weight:400; font-size:0.95rem;">Pensamos el desarrollo desde el primer trazo.</h4>
-            <p>No solo proyectamos edificios: entendemos qué hace que un emprendimiento funcione como negocio. En el desarrollo de un loteo privado de más de 50 manzanas en Alta Gracia intervinimos desde la concepción: la identidad y el nombre comercial del barrio, las propuestas de visualización del masterplan, el reglamento interno que ordena la convivencia y la valorización a futuro, y la propuesta de reutilización de una casona histórica como restaurante, sumando un activo de valor al loteo.</p>
-            <p style="margin-top:12px;">Esa mirada —la del que piensa el proyecto como inversión, no solo como obra— es la que ponemos a disposición de cada desarrollador.</p>
-          </div>
-
-          <div class="loteo-gallery">
-            <div class="loteo-images gallery-trigger" data-gallery="GERMANBANDUCCI">
-              <img src="img/loteo-germanbanducci/loteo-01.jpg" alt="Marca Loteo German Banducci" loading="lazy" class="loteo-marca" />
-              <div class="loteo-gallery-overlay">
-                <span class="loteo-view">Ver galería completa →</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- TRAYECTORIA EN OBRA -->
-      <div class="dev-trayectoria">
-        <p class="section-tag" style="margin-bottom:32px;">Trayectoria como jefe de obra · Edificios en Córdoba</p>
-        <div class="tray-grid">
-          <div class="tray-card gallery-trigger" data-gallery="ERCILIA1">
-            <div class="tray-img">
-              <img src="img/trayectoria/ercilia1/portada.jpg" alt="Edificio Ercilia I — Alta Córdoba" loading="lazy" />
-              <div class="tray-overlay"><span class="tray-ver">Ver proceso →</span></div>
-            </div>
-            <div class="tray-info">
-              <h4>Ercilia I</h4>
-              <p>Bedoya 120 · Alta Córdoba · 7 pisos · 2003</p>
-              <span class="tray-rol">Jefe de obra · Lovo y Asociados</span>
-            </div>
-          </div>
-          <div class="tray-card gallery-trigger" data-gallery="ERCILIA2">
-            <div class="tray-img">
-              <img src="img/trayectoria/ercilia2/portada.jpg" alt="Edificio Ercilia II — Alta Córdoba" loading="lazy" />
-              <div class="tray-overlay"><span class="tray-ver">Ver proceso →</span></div>
-            </div>
-            <div class="tray-info">
-              <h4>Ercilia II</h4>
-              <p>Bedoya 118 · Alta Córdoba · PB + 6 pisos + terraza · 2007</p>
-              <span class="tray-rol">Jefe de obra · Lovo y Asociados</span>
-            </div>
-          </div>
-          <div class="tray-card gallery-trigger" data-gallery="IRIS2">
-            <div class="tray-img">
-              <img src="img/trayectoria/iris2/portada.jpg" alt="Edificio Iris II — Centro Córdoba" loading="lazy" />
-              <div class="tray-overlay"><span class="tray-ver">Ver proceso →</span></div>
-            </div>
-            <div class="tray-info">
-              <h4>Iris II</h4>
-              <p>Corrientes 430 · Centro · PB + 7 pisos + terraza · 2006</p>
-              <span class="tray-rol">Jefe de obra · Lovo y Asociados</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="tray-cierre">
-          <h3>El que dirigió estas obras es el que hoy lleva tu modelo BIM.</h3>
-          <p>Más de 3.000 m² en altura construidos desde el pozo. Esa experiencia es la que evita los tiempos muertos y los sobrecostos: documento como quien sabe ejecutar, no como quien solo dibuja.</p>
-        </div>
-      </div>
-
-      <div class="dev-cta">
-        <h3>¿Tenés un terreno o un proyecto de vivienda colectiva en mente?</h3>
-        <p>Hablemos de números antes de empezar la obra.</p>
-        <a href="https://wa.me/5493516113457?text=Hola%20Fernando%2C%20te%20contacto%20por%20un%20proyecto%20de%20desarrollo%20inmobiliario." target="_blank" rel="noopener" class="btn-whatsapp" style="margin-top:24px;display:inline-flex;">
-          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          Hablemos de tu proyecto
-        </a>
-      </div>
-    </div>
-  </section>
+      <div class="panel" id="e-servicios" hidden><h2>¿En qué podemos ayudarte?</h2><div class="tres">
+        <div><h3>Arquitectura Residencial</h3><p>Diseño de viviendas unifamiliares, multifamiliares y condominios que reflejan la personalidad y el estilo de vida de sus habitantes.</p></div>
+        <div><h3>Arquitectura Comercial</h3><p>Oficinas, locales, hoteles y edificios corporativos diseñados para potenciar la productividad y la imagen de marca.</p></div>
+        <div><h3>Diseño Urbano</h3><p>Intervenciones en el espacio público, master plans y planificación urbana orientados a comunidades más habitables y sostenibles.</p></div>
+        <div><h3>Diseño de Interiores</h3><p>Interiorismo integral: materialidades, iluminación, mobiliario y arte para crear atmósferas únicas y funcionales.</p></div>
+        <div><h3>Dirección de Obra</h3><p>Supervisión técnica y gestión de obra para garantizar que cada proyecto se ejecute según planos, tiempos y presupuesto acordados.</p></div>
+        <div><h3>Consultoría & Asesoría</h3><p>Asesoramiento técnico, evaluación de factibilidad, consultoría en certificaciones sostenibles y revisión de proyectos.</p></div>
+      </div></div>
+      <div class="panel" id="e-bim" hidden><h2>Gestión integral con BIM</h2><div class="cuatro">
+        <div><h3>2D · Documentación técnica</h3><p>Planos, detalles constructivos y documentación legal completa.</p><small>Revit</small></div>
+        <div><h3>3D · Modelado y visualización</h3><p>Modelo tridimensional preciso para detectar interferencias y presentar el proyecto.</p><small>Revit · Navisworks</small></div>
+        <div><h3>4D · Planificación temporal</h3><p>Cronograma de obra integrado al modelo: visualización del avance etapa por etapa.</p><small>Navisworks</small></div>
+        <div><h3>5D · Control de costos</h3><p>Presupuesto vinculado al modelo. Mediciones automáticas y seguimiento en tiempo real.</p><small>Arquímedes · CYPECAD</small></div>
+      </div><h3 class="sub">Ejemplos de documentación</h3><div class="tira">
+        <button class="gallery-trigger" data-gallery="BIM" data-index="0"><img src="img/tapas/BIM0.webp" alt="INST-109 Axonométrica Red de Agua" loading="lazy" /><span>Armenia 498 · INST-109 · Axonométrica Red de Agua</span></button>
+        <button class="gallery-trigger" data-gallery="BIM" data-index="1"><img src="img/tapas/BIM1.webp" alt="INST-106 Detalles Instalaciones" loading="lazy" /><span>Armenia 498 · INST-106 · Detalles Instalaciones</span></button>
+        <button class="gallery-trigger" data-gallery="BIM" data-index="2"><img src="img/tapas/BIM2.webp" alt="MM-448 Cortes A-A y B-B" loading="lazy" /><span>MM-448 · Corte A-A y B-B · 1:100</span></button>
+        <button class="gallery-trigger" data-gallery="BIM" data-index="3"><img src="img/tapas/BIM3.webp" alt="MM-448 Plantas" loading="lazy" /><span>MM-448 · Plantas Nivel 1, 2, 3 y Techos</span></button>
+      </div></div>
+      <div class="panel" id="e-proceso" hidden><h2>Cómo es el proceso</h2><ol class="cuatro pasos">
+        <li><h3>Escucha</h3><p>Entendemos tus necesidades, presupuesto y visión antes de trazar una sola línea.</p></li>
+        <li><h3>Concepto</h3><p>Desarrollamos la idea fuerza del proyecto con bocetos, referencias y propuestas volumétricas.</p></li>
+        <li><h3>Diseño</h3><p>Producimos planos, renders 3D y documentación técnica completa para aprobar y construir.</p></li>
+        <li><h3>Ejecución</h3><p>Acompañamos la obra garantizando calidad, tiempos y el resultado soñado desde el inicio.</p></li>
+      </ol><p class="fin"><a class="fuerte" href="#contacto">Hablemos de tu proyecto</a></p></div>
+  </div></section>
 
   <!-- CONTACTO -->
-  <section id="contacto" class="section">
-    <div class="container contact-grid">
-      <div class="contact-info">
-        <p class="section-tag">Contacto</p>
-        <h2>Hablemos de tu proyecto</h2>
-        <p>Estamos disponibles para consultas, presupuestos y reuniones. Cuéntanos tu idea — la convertimos en realidad.</p>
-        <ul class="contact-data">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" fill="currentColor"/></svg>
-            <span>Córdoba, Argentina<br/>Reuniones en coworkings a convenir</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg>
-            <span>0351 611-3457</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
-            <span>contacto@fgfarquitectura.com</span>
-          </li>
-        </ul>
-        <a href="https://wa.me/5493516113457?text=Hola%20Fernando%2C%20me%20comunico%20desde%20tu%20web%20FGF%20Arquitectura" target="_blank" rel="noopener" class="btn-whatsapp">
-          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          Escribir por WhatsApp
-        </a>
-        <div class="social-links">
-          <a href="https://www.instagram.com/arqfernandoferreyra" target="_blank" rel="noopener" aria-label="Instagram @arqfernandoferreyra">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          </a>
-          <a href="#" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          </a>
-          <a href="#" aria-label="Houzz">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.274 0v7.844L5.15 12.327V24h5.35v-6.867h4.548V24H20.2V7.518z"/></svg>
-          </a>
-        </div>
+  <section id="contacto" class="v" hidden><div class="caja contacto">
+      <div><h2>Hablemos de tu proyecto</h2>
+        <div class="dire"><a class="tel" href="tel:+5493516113457">0351 611-3457</a><a href="mailto:contacto@fgfarquitectura.com">contacto@fgfarquitectura.com</a></div>
+        <p>Arq. Fernando Gabriel Ferreyra · MP 1-7110<br />Alta Gracia, Córdoba. Reuniones a convenir.</p>
+        <p class="redes"><a href="https://wa.me/5493516113457?text=Hola%20Fernando%2C%20me%20comunico%20desde%20tu%20web%20FGF%20Arquitectura" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a><a href="https://www.instagram.com/arqfernandoferreyra" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>Instagram</a></p>
       </div>
-
       <form class="contact-form" id="contactForm">
         <div class="form-row">
           <div class="form-group">
@@ -890,12 +273,14 @@
         </div>
         <div class="form-group">
           <label for="telefono">Teléfono</label>
-          <input type="tel" id="telefono" name="telefono" placeholder="+54 11 0000-0000" />
+          <input type="tel" id="telefono" name="telefono" placeholder="Con código de área" />
         </div>
         <div class="form-group">
           <label for="servicio">Tipo de proyecto</label>
           <select id="servicio" name="servicio">
             <option value="">Seleccionar...</option>
+            <option>Desarrollo inmobiliario o inversión</option>
+            <option>Visualización 3D interactiva</option>
             <option>Arquitectura Residencial</option>
             <option>Arquitectura Comercial</option>
             <option>Diseño Urbano</option>
@@ -908,19 +293,18 @@
           <label for="mensaje">Contanos tu proyecto *</label>
           <textarea id="mensaje" name="mensaje" required rows="5" placeholder="Describí brevemente tu proyecto: ubicación, superficie aproximada, presupuesto estimado y plazo..."></textarea>
         </div>
-        <button type="submit" class="btn-primary btn-full">Enviar consulta →</button>
+        <button type="submit" class="fuerte">Enviar consulta →</button>
         <p class="form-note">* Campos obligatorios. Te respondemos dentro de las 24 hs hábiles.</p>
         <div id="formSuccess" class="form-success hidden">
           ¡Listo! Se abrió WhatsApp con tu consulta. Si no se abrió automáticamente, escribinos directo al 0351 611-3457.
         </div>
       </form>
-    </div>
-  </section>
+  </div></section>
 
-  <!-- GALERÍA MODAL -->
+  <!-- GALERÍA -->
   <div id="galleryModal" class="gallery-modal hidden" role="dialog" aria-modal="true" aria-labelledby="gvTitle">
     <header class="gv-bar">
-      <button class="gv-back" id="galleryClose" aria-label="Volver a proyectos">← Proyectos</button>
+      <button class="gv-back" id="galleryClose" aria-label="Volver">← Volver</button>
       <span class="gv-pos" id="gvPos"></span>
       <button class="gv-x" id="galleryCloseX" aria-label="Cerrar">✕</button>
     </header>
@@ -952,21 +336,7 @@
     </div>
   </div>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <a href="#inicio" class="logo">FGF<span>arquitectura</span></a>
-      <p class="footer-copy">© 2026 FGF arquitectura. Todos los derechos reservados.</p>
-      <nav class="footer-nav">
-        <a href="#proyectos">Proyectos</a>
-        <a href="#nosotros">Nosotros</a>
-        <a href="#servicios">Servicios</a>
-        <a href="#contacto">Contacto</a>
-        <a href="https://www.instagram.com/arqfernandoferreyra" target="_blank" rel="noopener">@arqfernandoferreyra</a>
-      </nav>
-    </div>
-  </footer>
-
-  <script src="script.js?v=20261229c"></script>
+  <footer class="footer"><a href="#inicio" class="logo">FGF<span>arquitectura</span></a><p>© 2026 FGF arquitectura</p></footer>
+  <script src="script.js?v=20261231m"></script>
 </body>
 </html>

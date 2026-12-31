@@ -1,51 +1,43 @@
-// Navbar scroll effect
-const navbar = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  navbar.classList.toggle('scrolled', window.scrollY > 20);
-});
+// ── Secciones: una sola a la vista. #obras, #visualizacion, #desarrollistas (Proyectos), #estudio, #contacto, y cada lengüeta con su nombre (#d-casonas, #e-bim...)
+const SEC = [...document.querySelectorAll('.v')], VIEJOS = { nosotros: 'estudio', servicios: 'e-servicios', interactivo: 'visualizacion', recorridos: 'visualizacion', proyectos: 'obras', desarrolladores: 'desarrollistas' };
+const TITULO = document.title, menuToggle = document.getElementById('menuToggle'), navLinks = document.getElementById('navLinks');
+function lengueta(b) {
+  const caja = b.closest('.caja');
+  caja.querySelectorAll('.leng [data-p]').forEach(o => { const si = o === b; o.classList.toggle('ya', si); o.setAttribute('aria-selected', si); document.getElementById(o.dataset.p).hidden = !si; });
+  b.scrollIntoView({ block: 'nearest', inline: 'center' });
+}
+function ver(primera) {
+  let h = decodeURIComponent(location.hash.slice(1)); h = VIEJOS[h] || h;
+  const el = h && document.getElementById(h), panel = el && el.classList.contains('panel') ? el : null, s = (el && el.closest('.v')) || SEC[0];
+  SEC.forEach(x => { x.hidden = x !== s; });
+  const cambio = document.body.dataset.v !== s.id; document.body.dataset.v = s.id;
+  if (panel) lengueta(s.querySelector(`[data-p="${panel.id}"]`));
+  else if (cambio && s.querySelector('.leng [data-p]')) lengueta(s.querySelector('.leng [data-p]'));
+  navLinks.querySelectorAll('a').forEach(a => a.getAttribute('href') === '#' + s.id ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  const n = navLinks.querySelector('[aria-current]'); document.title = n ? `${n.textContent} · FGF Arquitectura` : TITULO;
+  menu(false); if (cambio || primera) scrollTo({ top: 0, behavior: 'instant' });
+}
+function menu(si) { navLinks.classList.toggle('open', si); menuToggle.setAttribute('aria-expanded', si); menuToggle.textContent = si ? 'Cerrar' : 'Menú'; }
+menuToggle.addEventListener('click', () => menu(!navLinks.classList.contains('open')));
+navLinks.addEventListener('click', e => { if (e.target.closest('a')) menu(false); });
+document.querySelectorAll('.leng [data-p]').forEach(b => b.addEventListener('click', () => { lengueta(b); history.replaceState(null, '', '#' + b.dataset.p); }));
+document.querySelectorAll('.leng[role=tablist]').forEach(l => l.addEventListener('keydown', e => {
+  const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; const B = [...l.children], b = B[(B.indexOf(document.activeElement) + d + B.length) % B.length]; b.focus(); b.click(); e.preventDefault();
+}));
+document.querySelectorAll('[data-servicio]').forEach(b => b.addEventListener('click', () => { document.getElementById('servicio').value = b.dataset.servicio; }));
+addEventListener('hashchange', () => { document.body.classList.add('listo'); ver(); });
+ver(true);
 
-// Mobile menu
-const menuToggle = document.getElementById('menuToggle');
-const navLinks = document.getElementById('navLinks');
-menuToggle.addEventListener('click', () => {
-  navLinks.classList.toggle('open');
-});
-navLinks.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => navLinks.classList.remove('open'));
-});
+// ── Barras del inicio: se ensancha la que se señala
+const franjas = [...document.querySelectorAll('.franja')];
+franjas.forEach(f => ['pointerenter', 'focus'].forEach(t => f.addEventListener(t, e => { if (e.pointerType !== 'touch') franjas.forEach(o => o.classList.toggle('ya', o === f)); })));
 
-// Project filters
-const filterBtns = document.querySelectorAll('.filter-btn');
-const projectCards = document.querySelectorAll('.project-card');
-
-filterBtns.forEach(btn => {
-  btn.addEventListener('click', () => {
-    filterBtns.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    const filter = btn.dataset.filter;
-    projectCards.forEach(card => {
-      const match = filter === 'all' || card.dataset.category === filter;
-      card.style.display = match ? '' : 'none';
-    });
-  });
-});
-
-// Scroll animations
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.15 });
-
-document.querySelectorAll(
-  '.project-card, .service-card, .team-card, .step, .about-text, .contact-info'
-).forEach(el => {
-  el.classList.add('fade-up');
-  observer.observe(el);
-});
+// ── Filtro de proyectos
+const filterBtns = document.querySelectorAll('.filter-btn'), projectCards = document.querySelectorAll('.project-card');
+filterBtns.forEach(btn => btn.addEventListener('click', () => {
+  filterBtns.forEach(b => b.classList.toggle('ya', b === btn));
+  projectCards.forEach(c => { c.style.display = btn.dataset.filter === 'all' || c.dataset.category === btn.dataset.filter ? '' : 'none'; });
+}));
 
 // Contact form — envía por email (Formspree) Y abre WhatsApp
 document.getElementById('contactForm').addEventListener('submit', function(e) {
@@ -152,11 +144,7 @@ const galleries = {
   // ── A-498 · Armenia 498 · Córdoba ─────────────────────────────────────────
   // Carpeta: img/A-498/   |   Portada: index.html → data-gallery="A498"
   A498: [
-    { type: 'video', src: 'video/A-498/interactivo-1-entender.mp4', poster: 'img/A-498/interactivo-1-entender.jpg', caption: 'Armenia 498 — Recorrido interactivo · Entender el proyecto: conjunto, fichas de cada unidad y planta en 3D · Unreal Engine 5' },
-    { type: 'video', src: 'video/A-498/interactivo-2-elegir.mp4', poster: 'img/A-498/interactivo-2-elegir.jpg', caption: 'Armenia 498 — Recorrido interactivo · El cliente elige materiales y terminaciones en vivo · Unreal Engine 5' },
-    { type: 'video', src: 'video/A-498/interactivo-3-vivir.mp4', poster: 'img/A-498/interactivo-3-vivir.jpg', caption: 'Armenia 498 — Recorrido interactivo · Vivirla antes de construirla: ambientes, iluminación y galería · Unreal Engine 5' },
     { type: 'img',   src: 'img/A-498/render-03.jpg',   caption: 'Armenia 498 — Fachada principal · Hormigón visto y ladrillo · Alta Gracia, 2026' },
-    { type: 'video', src: 'video/A-498/secuencia-01.mp4', caption: 'Armenia 498 — Secuencia animada · Recorrido del conjunto · Alta Gracia, 2026' },
     { type: 'img',   src: 'img/A-498/maqueta-01.jpg',   caption: 'Armenia 498 — Maqueta de estudio · Conjunto modular de 4 dúplex · Alta Gracia, 2026' },
     { type: 'img',   src: 'img/A-498/lamina-diseno.jpg', caption: 'Armenia 498 — Lámina conceptual · Planta, Sección, Axonométrico y Materialidad · Alta Gracia, 2026' },
     { type: 'img',   src: 'img/A-498/obra-03.jpg',      etapa: 'Mayo 2026 · Fundaciones y platea', caption: 'Armenia 498 — Losa de fundación · Armadura en ejecución · Alta Gracia, 2026' },
@@ -178,10 +166,7 @@ const galleries = {
     { type: 'img',   src: 'img/A-498/obra-19.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Instalación cloacal · Ramales y ventilación en contrapiso' },
     { type: 'img',   src: 'img/A-498/obra-20.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Circulación interior · Revoque grueso y cielorrasos terminados' },
     { type: 'img',   src: 'img/A-498/obra-21.jpg',      etapa: 'Diciembre 2026 · Revoque grueso e instalaciones', caption: 'Armenia 498 — Interior planta baja · Comienzo de instalaciones sanitarias' },
-    { type: 'video', src: 'video/A-498/anim-01.mp4',    caption: 'Armenia 498 — Animación · Recorrido exterior 01' },
-    { type: 'video', src: 'video/A-498/anim-02.mp4',    caption: 'Armenia 498 — Animación · Recorrido exterior 02' },
-    { type: 'video', src: 'video/A-498/anim-03.mp4',    caption: 'Armenia 498 — Animación · Recorrido exterior 03' },
-    { type: 'video', src: 'video/A-498/seq-7.mp4',      caption: 'Armenia 498 — Secuencia · Vista del conjunto' },
+    { type: 'video', src: 'video/A-498/seq-7.mp4',      caption: 'Armenia 498 — Secuencia · Interior de un dúplex' },
   ],
   // ── SALDANA · Causana · Córdoba ───────────────────────────────────────────
   // Carpeta: img/saldana/
@@ -549,9 +534,10 @@ const galleries = {
 
   // ── ESTANZUELA · Barrio La Estanzuela · La Calera ───────────────────────
   ESTANZUELA: [
-    { type: 'img', src: 'img/estanzuela/portada.png',  caption: 'Estanzuela — Fachada principal · Barrio La Estanzuela, La Calera, 2010' },
-    { type: 'img', src: 'img/estanzuela/render-01.png', caption: 'Estanzuela — Render exterior · La Calera' },
-    { type: 'img', src: 'img/estanzuela/render-02.png', caption: 'Estanzuela — Render exterior · La Calera' },
+    { type: 'img', src: 'img/estanzuela/fachada.jpg',    caption: 'Estanzuela — Fachada principal · Barrio La Estanzuela, La Calera, 2010' },
+    { type: 'img', src: 'img/estanzuela/maqueta-01.jpg', caption: 'Estanzuela — Maqueta digital en madera balsa' },
+    { type: 'img', group: 'obra', src: 'img/estanzuela/render-01.png', caption: 'Estanzuela — Obra en terminación · La Calera' },
+    { type: 'img', group: 'obra', src: 'img/estanzuela/render-02.png', caption: 'Estanzuela — Mampostería de planta baja · La Calera' },
   ],
 
   // ── F-2600 · Barrio San Lorenzo · Ferreyra, Córdoba ─────────────────────
@@ -654,7 +640,9 @@ function obrasVisibles() {
   return [...document.querySelectorAll('.project-card[data-gallery]')].filter(c => c.style.display !== 'none');
 }
 
+let vuelve = null;
 function openGallery(key, index = null) {
+  if (modal.classList.contains('hidden')) vuelve = document.activeElement;
   const lista = galleries[key] || [];
   if (!lista.length) return;
   // orden: por pestaña, respetando el orden original dentro de cada una
@@ -737,6 +725,7 @@ function closeGallery() {
   const v = stage.querySelector('video'); if (v) v.pause();
   modal.classList.add('hidden');
   document.body.style.overflow = '';
+  if (vuelve) vuelve.focus({ preventScroll: true });
 }
 
 document.getElementById('galleryClose').addEventListener('click', closeGallery);
@@ -764,63 +753,9 @@ document.querySelectorAll('.gallery-trigger').forEach(el => {
   });
 });
 document.querySelectorAll('.project-card[data-gallery]').forEach(card => {
-  card.style.cursor = 'pointer';
   card.addEventListener('click', e => {
     if (e.target.closest('a')) return;
     openGallery(card.dataset.gallery);
   });
 });
 
-// Active nav link on scroll
-const sections = document.querySelectorAll('section[id]');
-const navItems = document.querySelectorAll('.nav-links a');
-const scrollSpy = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      navItems.forEach(a => {
-        a.style.color = '';
-        if (a.getAttribute('href') === '#' + entry.target.id) {
-          a.style.color = 'var(--black)';
-        }
-      });
-    }
-  });
-}, { rootMargin: '-40% 0px -55% 0px' });
-
-sections.forEach(s => scrollSpy.observe(s));
-
-// ── Recorrido interactivo (sección #interactivo) ──
-// Para sumar otra obra (pádel, templo...): agregar un objeto a INTERACTIVOS.
-// Si la obra tiene recorrido 360, va en "recorrido" y aparece solo el cartel con el botón.
-// Si hay más de una obra, aparecen solos los botones para elegir la obra.
-const INTERACTIVOS = [
-  { obra: 'Armenia 498', galeria: 'A498', texto: 'Ejemplo real: Armenia 498, 4 dúplex en Alta Gracia',
-    recorrido: { url: 'armenia-498/', foto: 'armenia-498/img/foto_00.webp', titulo: 'Entrá y recorrelo', texto: 'Caminá por los cuatro dúplex ambiente por ambiente, de día y de noche. Anda en la computadora, la tablet y el teléfono.', boton: 'Recorrer Armenia 498 en 360°' },
-    videos: [] },
-];
-(function () {
-  const vid = document.getElementById('ixVideo'); if (!vid) return;
-  const proys = document.getElementById('ixProys'), tabs = document.getElementById('ixTabs'), cap = document.getElementById('ixCap');
-  const ver = (p, i, play) => {
-    const v = p.videos[i];
-    tabs.querySelectorAll('.ix-tab').forEach((b, k) => b.classList.toggle('active', k === i));
-    vid.poster = v.poster; vid.src = v.src; if (play) vid.play().catch(() => {});
-  };
-  const obra = (p, play) => {
-    const hay = p.videos.length > 0;   // sin videos queda solo el recorrido, en grande
-    vid.style.display = tabs.style.display = hay ? '' : 'none';
-    proys.querySelectorAll('.ix-proy').forEach(b => b.classList.toggle('active', b.textContent === p.obra));
-    tabs.innerHTML = p.videos.map(v => `<button class="ix-tab">${v.titulo}</button>`).join('');
-    tabs.querySelectorAll('.ix-tab').forEach((b, i) => b.addEventListener('click', () => ver(p, i, true)));
-    cap.innerHTML = `${p.texto} · <a href="#" data-g="${p.galeria}">ver la obra →</a>`;
-    cap.querySelector('a').addEventListener('click', e => { e.preventDefault(); openGallery(p.galeria); });
-    const r = p.recorrido, caja = document.getElementById('ixRecorrido');
-    if (caja) caja.innerHTML = r ? `<a class="ix-360${hay ? '' : ' ix-360-solo'}" href="${r.url}"><img src="${r.foto}" alt="" loading="lazy" /><span class="ix-360-txt"><strong>${r.titulo}</strong><span>${r.texto}</span><b class="ix-360-btn">${r.boton}</b></span></a>` : '';
-    if (hay) ver(p, 0, play);
-  };
-  if (INTERACTIVOS.length > 1) {
-    proys.innerHTML = INTERACTIVOS.map(p => `<button class="ix-proy">${p.obra}</button>`).join('');
-    proys.querySelectorAll('.ix-proy').forEach((b, i) => b.addEventListener('click', () => obra(INTERACTIVOS[i], true)));
-  }
-  obra(INTERACTIVOS[0], false);
-})();

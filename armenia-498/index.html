@@ -4,27 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Armenia 498 · Recorrido virtual</title>
-<meta name="description" content="Cuatro dúplex de 75 m² con dos dormitorios, cochera y patio. Recorrelos en 360 grados, mirá las plantas y las fotos.">
-<meta name="theme-color" content="#15191a">
+<meta name="description" content="Cuatro dúplex de 75 m² con dos dormitorios, cochera y patio. Recorrelos caminando, desde el navegador.">
+<meta name="theme-color" content="#181e22">
 <link rel="stylesheet" href="estilo.css">
 </head>
-<body>
-<canvas id="vista" aria-label="Vista en 360 grados. Arrastrá para mirar alrededor."></canvas>
-<div id="puntos"></div>
+<body data-donde="portada">
+<canvas id="vista" aria-label="Vista en 360 grados. Con las flechas del teclado se camina y se gira."></canvas>
+<svg id="flechas" aria-label="Caminar"></svg><div id="carteles"></div>
 <div id="velo"></div>
-
-<header id="titulo">
-  <h1 id="t1">Armenia 498</h1>
-  <p id="t2">Cuatro dúplex de 75 m²</p>
-</header>
 
 <main id="portada" class="hoja">
   <div class="cuerpo">
-    <a id="estudio" href="../#interactivo" hidden>‹  FGF Arquitectura</a>
-    <h2>Armenia 498</h2>
-    <p>Cuatro dúplex de 75 m² con dos dormitorios, cochera y patio. Entrá y mirá todo, ambiente por ambiente.</p>
+    <a class="volver" href="../#visualizacion">‹  FGF Arquitectura</a>
+    <h1>Armenia 498</h1>
+    <p>Cuatro dúplex de 75 m² con dos dormitorios, cochera y patio. Entrá desde la calle y caminalos por dentro.</p>
     <nav class="grandes">
-      <button data-ir="recorrer"><b>Recorrer en 360°</b><span>Caminá por los cuatro dúplex</span></button>
+      <button data-ir="recorrer"><b>Caminar los dúplex</b><span>Con las flechas del teclado o el dedo</span></button>
       <button data-ir="plantas"><b>Ver las plantas</b><span>Planta baja y planta alta amuebladas</span></button>
       <button data-ir="fotos"><b>Fotos</b><span>De día y de noche</span></button>
       <button data-ir="unidades"><b>Las unidades</b><span>Superficies, patio y ampliación</span></button>
@@ -32,22 +27,21 @@
   </div>
 </main>
 
-<nav id="duplex" class="barra" aria-label="Elegir dúplex"></nav>
-<nav id="cuartos" class="barra" aria-label="Elegir ambiente"></nav>
-<button id="mini" aria-label="Ver la planta"><img alt=""><i></i></button>
+<div id="lado"><button id="titulo" aria-controls="lista"><b id="t1">Armenia 498</b><span id="t2"></span></button><nav id="lista" aria-label="Elegir lugar"></nav></div>
+<button id="mini" aria-label="Ver la planta"><div><img alt=""><i></i></div></button>
 <button id="menu" class="boton">Menú</button>
-<button id="noche" class="boton" hidden>Ver de noche</button>
-<p id="ayuda">Arrastrá para mirar alrededor. Tocá un cartel para avanzar.</p>
+<button id="noche" class="boton" hidden>De noche</button>
+<p id="ayuda" role="status"></p>
 
 <section id="plantas" class="hoja" hidden><div class="ancho">
   <h2>Las plantas</h2>
-  <div class="filas"><nav class="pest" id="pd"></nav><nav class="pest" id="pp"><button data-p="0">Planta baja</button><button data-p="1">Planta alta</button></nav></div>
+  <div class="filas"><nav class="pest" id="pd"></nav><nav class="pest" id="pp"></nav></div>
   <div class="lamina"><div id="plano"><img alt="Planta amueblada vista desde arriba"><div id="rotulos"></div></div><aside id="planodatos"></aside></div>
 </div></section>
 
 <section id="fotos" class="hoja" hidden><div class="ancho"><h2>Fotos</h2><div id="grilla"></div></div></section>
 <section id="unidades" class="hoja" hidden><div class="ancho"><h2>Las unidades</h2><div id="fichas"></div><p class="nota">Imágenes ilustrativas del proyecto. Modelo de la Toyota Hilux: Asadawut.Kaewma, licencia CC BY 4.0.</p></div></section>
-<dialog id="foto"><img alt=""><p></p><button class="ant" aria-label="Foto anterior">‹</button><button class="sig" aria-label="Foto siguiente">›</button><button class="cer boton">Cerrar</button></dialog>
+<dialog id="foto"><img alt=""><p></p><button class="ant" aria-label="Imagen anterior">‹</button><button class="sig" aria-label="Imagen siguiente">›</button><button class="cer boton">Cerrar</button></dialog>
 <noscript>Para ver el recorrido hace falta tener JavaScript activado.</noscript>
 <script src="datos.js"></script>
 <script src="visor.js"></script>

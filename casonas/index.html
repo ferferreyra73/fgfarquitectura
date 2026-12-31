@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Casonas de Lomas</title>
+<meta name="description" content="Siete lotes en Alta Gracia para desarrollar: 24 departamentos, cochera bajo una loma verde y terraza con pileta. Recorré el proyecto caminando, desde el navegador.">
+<meta name="theme-color" content="#181e22">
+<meta property="og:title" content="Casonas de Lomas · 7 lotes en Alta Gracia para desarrollar"><meta property="og:image" content="https://fgfarquitectura.com/casonas/img/compartir.jpg"><meta property="og:description" content="24 departamentos, cochera bajo una loma verde y terraza con pileta. Caminá el proyecto desde el teléfono o la computadora."><meta property="og:url" content="https://fgfarquitectura.com/casonas/"><meta property="og:type" content="website">
+<link rel="canonical" href="https://fgfarquitectura.com/casonas/">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body data-donde="portada">
+<canvas id="vista" aria-label="Vista en 360 grados. Con las flechas del teclado se camina y se gira."></canvas>
+<svg id="flechas" aria-label="Caminar"></svg><div id="carteles"></div>
+<div id="velo"></div>
+
+<div id="lado"><button id="titulo" aria-controls="lista"><b id="t1">Casonas de Lomas</b><span id="t2"></span></button><nav id="lista" aria-label="Elegir lugar"></nav></div>
+
+<main id="portada" class="hoja"><div class="cuerpo">
+  <a class="volver" href="../#desarrollistas">‹  FGF Arquitectura</a>
+  <h1>Casonas de Lomas</h1>
+  <p>7 lotes en Alta Gracia para desarrollar. Entrá y caminá el proyecto: la calle, la cochera, la terraza y tres departamentos.</p>
+  <nav class="grandes">
+    <button data-ir="recorrer" data-a="x1"><b>Caminar el edificio</b><span>Con las flechas del teclado o el dedo</span></button>
+    <button data-ir="proyecto"><b>El proyecto</b><span>Qué hay, qué se busca y contacto</span></button>
+    <button data-ir="plantas"><b>Las plantas</b><span>Amuebladas, piso por piso</span></button>
+    <button data-ir="fotos"><b>Imágenes</b><span>Por fuera y por dentro</span></button>
+  </nav>
+</div></main>
+
+<button id="mini" aria-label="Ver la planta"><div><img alt=""><i></i></div></button>
+<button id="menu" class="boton">Menú</button>
+<p id="ayuda" role="status"></p>
+
+<section id="proyecto" class="hoja" hidden><div class="ancho">
+  <h2>El proyecto</h2>
+  <div class="dos">
+    <div>
+      <p class="guia">Tierra, proyecto y factibilidad en un mismo lugar.</p>
+      <p>Los siete lotes tienen su escritura, están inscriptos y cada uno tiene su matrícula. Quien entra no arranca de cero: hay siete títulos para unir en un solo terreno, un anteproyecto completo de 24 departamentos y una factibilidad ya estudiada.</p>
+      <p>Pensado para desarrollistas, inversores o grupos que quieran llevarlo a obra. Está abierto a asociarse o a vender el proyecto.</p>
+      <dl>
+        <div><dt>Ubicación</dt><dd>Zona norte de Alta Gracia, loteo Lomas de la Estancia</dd></div>
+        <div><dt>Terreno</dt><dd>5.600 m², siete lotes de 20 × 40 m, en esquina</dd></div>
+        <div><dt>Escrituras</dt><dd>Siete, inscriptas, con una matrícula por lote</dd></div>
+        <div><dt>El loteo</dt><dd>Nuevo y en pleno desarrollo. En esta manzana ya están habilitados el agua, la cloaca y la luz. El gas es la próxima obra</dd></div>
+        <div><dt>Vivienda</dt><dd>24 departamentos de 2 y 3 dormitorios</dd></div>
+        <div><dt>Altura</dt><dd>Tres pisos y terraza</dd></div>
+        <div><dt>Superficie cubierta</dt><dd>4.285 m², más cochera y galería</dd></div>
+        <div><dt>Balcones</dt><dd>De 55 a 79 m² cada uno, con asador</dd></div>
+        <div><dt>Cocheras</dt><dd>24, bajo una loma verde</dd></div>
+        <div><dt>Uso común</dt><dd>Pileta, dos quinchos, solárium, fogonero, juegos y huerta</dd></div>
+        <div><dt>Instalaciones</dt><dd>Piso radiante, aire por conductos y 104 paneles solares</dd></div>
+      </dl>
+      <p class="nota">Superficies del anteproyecto de diciembre de 2026, sujetas a ajuste. Índices verificados por el estudio sobre las ordenanzas 8547 y 8548 de Alta Gracia. No constituye una oferta de venta.</p>
+    </div>
+    <aside class="contacto">
+      <h3>Conversemos</h3>
+      <p>Coordinamos una reunión y lo recorremos juntos.</p>
+      <a class="tel" href="tel:+5493516113457">0351 611-3457</a>
+      <a href="mailto:contacto@fgfarquitectura.com?subject=Casonas%20de%20Lomas">contacto@fgfarquitectura.com</a>
+      <p class="quien">Arq. Fernando Gabriel Ferreyra · MP 1-7110</p>
+      <a class="fuerte" href="Brochure-Casonas-de-Lomas.pdf" target="_blank" rel="noopener">Ver el brochure en PDF</a>
+    </aside>
+  </div>
+</div></section>
+
+<section id="plantas" class="hoja" hidden><div class="ancho">
+  <h2>Las plantas</h2><nav class="pest" id="pp"></nav>
+  <div id="plano"><img alt="Planta amueblada vista desde arriba"><div id="rotulos"></div></div>
+  <p id="planodatos"></p><p class="nota">La calle queda abajo, al norte. Tocá un cartel para entrar.</p>
+</div></section>
+
+<section id="fotos" class="hoja" hidden><div class="ancho"><h2>Imágenes</h2><div id="grilla"></div><p class="nota">Imágenes del modelo digital. En la cochera, el modelo de la Toyota Hilux es de Asadawut.Kaewma, licencia CC BY 4.0.</p></div></section>
+<dialog id="foto"><img alt=""><p></p><button class="ant" aria-label="Imagen anterior">‹</button><button class="sig" aria-label="Imagen siguiente">›</button><button class="cer boton">Cerrar</button></dialog>
+<noscript>Para ver el recorrido hace falta tener JavaScript activado.</noscript>
+<script src="datos.js"></script><script src="visor.js"></script><script src="app.js"></script>
+</body>
+</html>
