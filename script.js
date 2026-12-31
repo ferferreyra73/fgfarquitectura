@@ -534,8 +534,8 @@ const galleries = {
 
   // ── ESTANZUELA · Barrio La Estanzuela · La Calera ───────────────────────
   ESTANZUELA: [
-    { type: 'img', src: 'img/estanzuela/fachada.jpg',    caption: 'Estanzuela — Fachada principal · Barrio La Estanzuela, La Calera, 2010' },
     { type: 'img', src: 'img/estanzuela/maqueta-01.jpg', caption: 'Estanzuela — Maqueta digital en madera balsa' },
+    { type: 'img', src: 'img/estanzuela/fachada.jpg',    caption: 'Estanzuela — Fachada principal · Barrio La Estanzuela, La Calera, 2010' },
     { type: 'img', group: 'obra', src: 'img/estanzuela/render-01.png', caption: 'Estanzuela — Obra en terminación · La Calera' },
     { type: 'img', group: 'obra', src: 'img/estanzuela/render-02.png', caption: 'Estanzuela — Mampostería de planta baja · La Calera' },
   ],
