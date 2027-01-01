@@ -759,3 +759,16 @@ document.querySelectorAll('.project-card[data-gallery]').forEach(card => {
   });
 });
 
+
+// Video del programa interactivo: vertical en el telefono, horizontal en la computadora. Se descarga recien al tocarlo.
+(() => {
+  const v = document.getElementById('demo'), b = document.getElementById('demo-b');
+  if (!v) return;
+  if (matchMedia('(max-width: 640px)').matches) { v.poster = v.dataset.pv; v.src = v.dataset.v; v.width = 720; v.height = 1280; }
+  v.controls = false;
+  const empieza = () => { b.hidden = true; v.controls = true; };
+  b.addEventListener('click', () => { empieza(); v.play(); v.focus(); });
+  v.addEventListener('click', () => { if (!b.hidden) { empieza(); v.play(); } });
+  v.addEventListener('ended', () => { v.controls = false; b.hidden = false; b.lastChild.textContent = 'Ver de nuevo'; v.load(); });
+  window.addEventListener('hashchange', () => { if (v.closest('.v').hidden) v.pause(); });
+})();
