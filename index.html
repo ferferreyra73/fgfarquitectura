@@ -61,7 +61,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20270101a" />
+  <link rel="stylesheet" href="styles.css?v=20270101b" />
 </head>
 <body data-v="inicio">
   <nav id="navbar" aria-label="Principal">
@@ -144,9 +144,21 @@
       <h2>Visualización 3D interactiva</h2>
       <p class="guia">Tu proyecto se recorre antes de construirlo. Lo modelamos, lo ambientamos y te lo entregamos listo para mostrar y vender.</p>
       <figure class="demo">
-        <div class="demo-v"><video id="demo" controls playsinline preload="none" poster="img/inicio/interactivo-h.webp" src="video/casonas/interactivo-h.mp4" data-v="video/casonas/interactivo-v.mp4" data-pv="img/inicio/interactivo-v.webp" width="1600" height="900" aria-label="Video del programa interactivo de Casonas de Lomas"></video><button type="button" id="demo-b"><span aria-hidden="true">▶</span>Ver el video</button></div>
-        <figcaption><h3>Esto no es un video grabado</h3><p>Elegí tu departamento, entrá, cambiá los materiales y mirá el sol a cada hora. Hacemos este programa para tu proyecto.</p><small>Camioneta: “Toyota Hilux Revo Prerunner 2021” de Asadawut.Kaewma, licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>, con cambios.</small></figcaption>
+        <div class="demo-v"><video id="demo" controls playsinline preload="none" poster="img/inicio/interactivo-h.webp" src="video/casonas/programa-h.mp4" data-v="video/casonas/programa-v.mp4" data-pv="img/inicio/interactivo-v.webp" width="1600" height="900" aria-label="Video del programa interactivo de Casonas de Lomas"></video><button type="button" id="demo-b"><span aria-hidden="true">▶</span>Ver el video</button></div>
+        <figcaption><h3>Te entregamos un programa con tu proyecto adentro</h3>
+          <p>Viene empaquetado, listo para abrir en tu computadora. No es una animación: lo manejás vos. Caminás por los ambientes, elegís la unidad, cambiás los muebles y los materiales, y lo ambientás con la luz de cada hora.</p>
+          <p><b>En la computadora:</b> con teclado y mouse, o con un joystick.</p>
+          <p><b>En el teléfono o la tablet:</b> con el programa abierto, escaneás el código QR y lo manejás con el dedo, en la misma red Wi-Fi.</p></figcaption>
       </figure>
+      <h3 class="sub">Qué hace cada tecla y cada botón</h3>
+      <div class="teclas">
+        <div><p>Caminar por el proyecto</p><span class="tt"><span><span class="k"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><i>teclado</i></span><span><span class="k"><kbd class="ps"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/></svg></kbd></span><i>palanca</i></span></span></div>
+        <div><p>Abrir puertas, cortinas y luces</p><span class="tt"><span><span class="k"><kbd>E</kbd></span><i>teclado</i></span><span><span class="k"><kbd class="ps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span class="oc">cruz</span></kbd></span><i>joystick</i></span></span></div>
+        <div><p>Cambiar materiales y muebles</p><span class="tt"><span><span class="k"><kbd>T</kbd></span><i>teclado</i></span><span><span class="k"><kbd class="ps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7z"/></svg><span class="oc">cuadrado</span></kbd></span><i>joystick</i></span></span></div>
+        <div><p>Mover el sol y cambiar el clima</p><span class="tt"><span><span class="k"><kbd>C</kbd></span><i>teclado</i></span><span><span class="k"><kbd class="ps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6l6.5 11h-13z"/></svg><span class="oc">triángulo</span></kbd></span><i>joystick</i></span></span></div>
+        <div><p>Manejar la camioneta</p><span class="tt"><span><span class="k"><kbd>W</kbd></span><i>teclado</i></span><span><span class="k"><kbd>R2</kbd></span><i>joystick</i></span></span></div>
+      </div>
+      <p class="nota">En el video se encienden cuando se usan. En la pantalla táctil, todo se hace tocando. Es el programa de Casonas de Lomas, 24 departamentos en Alta Gracia. Camioneta: “Toyota Hilux Revo Prerunner 2021” de Asadawut.Kaewma, licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>, con cambios.</p>
       <h3 class="sub">A quién le sirve</h3>
       <div class="tres quien">
         <div><h3>Desarrollistas</h3><p>Particulares o empresas con un loteo, un edificio o un conjunto. Para presentarlo a inversores y vender desde el pozo.</p></div>
@@ -155,7 +167,7 @@
       </div>
       <h3 class="sub">Cómo lo podemos mostrar</h3>
       <div class="modos">
-        <div><img src="img/inicio/v1.webp" alt="Programa interactivo con el panel para cambiar muebles y colores" loading="lazy" width="960" height="600" /><h3>Interactivo</h3><p>Un programa para la oficina de ventas. Se camina libre con teclado, mando de juegos o pantalla táctil, y se cambian la hora, las luces, los colores y los muebles.</p></div>
+        <div><img src="img/inicio/v1.webp" alt="Programa interactivo con el panel para cambiar muebles y colores" loading="lazy" width="960" height="600" /><h3>Interactivo</h3><p>Un programa para la oficina de ventas. Se camina libre con teclado, joystick o pantalla táctil, y se cambian la hora, las luces, los colores y los muebles.</p></div>
         <div><a href="casonas/#ta"><img src="img/inicio/v2.webp" alt="Recorrido con flechas en el piso, por la terraza" loading="lazy" width="960" height="600" /></a><h3>Tipo Street View</h3><p>Se avanza con flechas en el piso, como en los mapas de la calle. Abre en cualquier teléfono o computadora, sin instalar nada.</p></div>
         <div><a href="casonas/#td"><img src="img/inicio/v3.webp" alt="Vista completa en 360 grados desde la pileta" loading="lazy" width="960" height="600" /></a><h3>Vistas 360°</h3><p>Los puntos clave del proyecto, para mirar alrededor con el dedo. Es la opción más simple y rápida para un aviso.</p></div>
         <div><a href="casonas/"><img src="img/inicio/v4.webp" alt="Página web del proyecto en computadora y teléfono" loading="lazy" width="960" height="600" /></a><h3>Web del proyecto</h3><p>Página propia con el recorrido, las plantas, las unidades y las imágenes. Con un código QR se abre desde el cartel de obra o un folleto.</p></div>
@@ -341,6 +353,6 @@
   </div>
 
   <footer class="footer"><a href="#inicio" class="logo">FGF<span>arquitectura</span></a><p>© 2026 FGF arquitectura</p></footer>
-  <script src="script.js?v=20270101a"></script>
+  <script src="script.js?v=20270101b"></script>
 </body>
 </html>
